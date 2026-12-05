@@ -61,6 +61,12 @@ Bulgarian). Implicit SoA proxy = the gaze-congruency RT effect itself, standardi
 Cohen's *d* per condition. Three experiments differ only in the direction-selection response
 modality: **Exp1 = keypress, Exp2 = mouse click, Exp3 = touchscreen tap.**
 
+**Writing rule (user, 2026-12-01):** "implicit SoA proxy" above describes how the *d* variable is
+used in the analysis. It is not a claim the thesis text may make. Never present the gaze-cueing
+effect (RT, or its *d*) as an implicit measure or indicator of SoA in the write-up. At most, mention
+vaguely that it may reflect agency-related processes. The only SoA measure is the explicit Likert
+ratings.
+
 Exp2's direction-selection response is a **single discrete mouse click**, hit-tested against two
 static zones at click time — there is no continuous cursor-trajectory data in the export, despite
 the "richer/continuous movement" framing used in some theoretical discussion (that framing is about
