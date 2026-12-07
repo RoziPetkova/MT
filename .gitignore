@@ -43,3 +43,6 @@ literature/My Library/files/
 # --- Loose paper PDFs in literature/ (~84 MB, copyrighted, duplicates of Zotero storage).
 #     The 28 PDFs committed before 2026-12-06 stay tracked; new ones are ignored. ---
 literature/*.pdf
+
+# Build intermediates of texts/build_draft.py
+texts/_build/
