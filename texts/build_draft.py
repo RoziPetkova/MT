@@ -199,6 +199,16 @@ def make_reference_docx(path):
     st.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
     st.paragraph_format.space_after = Pt(24)
 
+    if "Figure caption" not in names:
+        st = doc.styles.add_style("Figure caption", WD_STYLE_TYPE.PARAGRAPH)
+        st.base_style = doc.styles["Normal"]
+    st = doc.styles["Figure caption"]
+    st.font.size = Pt(10)
+    st.paragraph_format.line_spacing = 1.0
+    st.paragraph_format.space_before = Pt(0)
+    st.paragraph_format.space_after = Pt(12)
+    st.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+
     if "Supervisor note" not in names:
         st = doc.styles.add_style("Supervisor note", WD_STYLE_TYPE.PARAGRAPH)
         st.base_style = doc.styles["Normal"]
