@@ -1,0 +1,66 @@
+# Guidelines for writing the Results sections
+
+These guidelines are drawn from Armina's comments on the Experiment 1 results (Version 1.0, November 2026). They apply to every results text: Experiments 2 and 3 and the cross-experiment analysis.
+
+When in doubt, follow the model paper, **Petkova & Janyan (2026)**. Armina repeatedly asked for the tables and reporting to look like the ones there.
+
+## 1. Voice and style
+
+- **Never use "we" or "us."** The thesis has one author. Use the passive voice ("one participant was excluded"). Use "I" only to stress that something is your own thought or decision.
+- **Don't explain statistics to the reader.** Avoid sentences such as "Given the absence of a significant interaction, the main effects were interpretable." Report the result and move on.
+- **Avoid jargon where a plain word works.** Armina marked these as unclear:
+  - "decompose": write "Bonferroni post-hoc comparisons showed…"
+  - "collapsed across…": leave it out, or write "averaged over…"
+  - "qualified by": write "In addition, the interaction was significant."
+  - "within-condition"
+  - "item" for the questionnaire: say **"question"** (the caused, controlled and predicted questions)
+  - "ipsatized": if a technique is needed, name it once in plain words and say why (see section 4)
+  - shorthand such as "consistent — controlled/predicted r = .75"
+- **Every sentence must be understandable on its own.** If Armina has to ask "what does this mean?", rewrite it.
+- **Exclusions:** call the removal of RT outliers **trimming**. Give a reason for every exclusion criterion (why 2 SD, why 85 %), briefly or with a citation.
+- **Percentages of excluded trials:** if each step's percentage is taken from the trials left after the previous step, the steps can't be added up. Give the overall figure as a count of all trials ("740 of 7,056 trials, 10.5 %").
+
+## 2. Structure: sections and subsections
+
+- **Keep the section structure clean and consistent.** All headings at the same level should have the same format; use Word heading styles, not bold text or plain paragraphs.
+- **Don't create a subsection for every step.** Armina rejected separate subsections for "Post-hoc comparisons" and "Simple main effects". Post-hoc results go in the same paragraph as the effect they explain.
+- **Say each result once.** Don't report the same post-hoc comparisons both in the main paragraph and again in a later subsection.
+- **Secondary analyses go to an appendix.** Examples are the correlation matrix of RTs and initiation time. In the text, summarise in one sentence and refer to the appendix.
+
+## 3. Tables and figures
+
+- **Use the table format from Petkova & Janyan (2026):**
+  - one cell per condition, containing `M (SD), CI-lower – CI-upper`
+  - Action Consistency in the rows, Gaze Congruency in the columns (or the other way round, but always a crossed table)
+  - not a long list of one row per condition with many columns
+- **The caption goes on the same line as the table number:** "Table 1: Mean RTs, standard deviations (SD) in parentheses, and 95 % confidence intervals (CI) per condition, ms." Use the same punctuation after the number in every caption.
+- **The table note should make the table self-explanatory.** For example, give the rating scale (1 = "I completely disagree", 7 = "I completely agree") so the reader doesn't have to look for it in the text.
+- **Don't make a table for a few numbers.** Armina asked to remove the table of three pairwise comparisons and the ANCOVA summary table; those values go in the text.
+- **If a table is shown, don't repeat all of it in the text.** Summarise the most important results.
+- **Add figures where they help.** Armina asked for a figure of the questionnaire ratings by condition, and one showing how the covariate relates to RT in the ANCOVA. Figure captions follow the model paper: "Figure 1: … Vertical bars denote 95 % CI."
+
+## 4. Reporting statistics
+
+- **Bonferroni correction for all post-hoc comparisons.** Say so once. Don't write "p_bonf" or "p_Bonferroni": the reader already knows.
+- **Greenhouse–Geisser correction wherever it applies**, including interactions, not only main effects. Report the corrected df.
+- **Exact values, not thresholds.** Write "Mauchly's test, p = .012", not "p < .05" or "p > .05". The exception is very small p-values: "p < .001".
+- **Always give means, not only differences.** When two conditions are compared, give both means (e.g. "consistent, M = 508.5 ms, vs. control, M = 528.7 ms").
+- **Be consistent about what you present.** If the analysis is run on means, present means. If it's run on difference scores, present differences. Don't mix the two, and don't always use ΔM.
+- **Every CI must say what it is a CI of**, e.g. "mean difference = −20.18 ms, 95 % CI of the difference [−37.57, −2.78]".
+- **Give the SD wherever you give a mean or a cutoff**, e.g. "cutoff = 701.1 ms (group M = …, SD = …)".
+- **Explain every symbol once in words**, e.g. "the correlation among the repeated measures (ρ)" or "ε, the Greenhouse–Geisser estimate". Explain each value you enter in a power analysis, and say why it was used for the main effects and the interaction.
+- **No simple main effects after a non-significant interaction.** If simple effects or other extra comparisons are run, the p-level must be adjusted (Bonferroni). Effects that are only significant without adjustment must not be reported as significant.
+- **Assumptions for every ANOVA**, including the questionnaire ANOVA:
+  - Report normality, e.g. Shapiro–Wilk.
+  - For Likert ratings, say why a parametric ANOVA was used rather than a non-parametric test. A reader will ask.
+- **Covariates:**
+  - Explain why the covariate is in the model (Armina asked why initiation time and not something else).
+  - If the covariate is centered, center it everywhere it's used and explain why in one plain sentence.
+  - Comment on what the ANCOVA changes compared with the ANOVA, e.g. "removing a possible confound slightly strengthened the effects".
+- **Leave out results you can't explain clearly.** If a result can't be put in plain words, it belongs in the appendix or nowhere.
+
+## 5. Project-wide rules (from the thesis, not only Armina's comments)
+
+- The experiments differ in **range of motion** (keypress → mouse click → touchscreen tap). Never call this "movement modality", and never call Experiment 3 "pointing".
+- **The gaze-cueing effect is not a measure of sense of agency.** Don't call it "implicit SoA". The only SoA measure is the questionnaire ratings.
+- **Every number must be checked against the JASP file or the data**, not copied from an earlier draft.
