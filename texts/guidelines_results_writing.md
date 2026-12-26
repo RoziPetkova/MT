@@ -64,6 +64,7 @@ When in doubt, follow the model paper, **Petkova & Janyan (2026)**. Armina repea
 - **Every CI must be clear about what it is a CI of.** If it isn't needed, as with post-hoc differences, leave it out.
 - **Give the SD wherever you give a mean or a cutoff**, e.g. "cutoff = 701 ms (group M = 523 ms, SD = 89 ms)".
 - **Explain every symbol once in words**, e.g. "the correlation among the repeated measures (ρ)" or "ε, the Greenhouse–Geisser estimate". Explain each value you enter in a power analysis, and say why it was used for the main effects and the interaction.
+- **Interaction post-hocs: Bonferroni over all pairs of cells**, not JASP's "conditional comparisons" (correction within each level only). Armina rejected the conditional approach. In JASP, leave the conditional post-hoc table switched off, and say in the text "corrected for all pairs of the nine conditions".
 - **No simple main effects after a non-significant interaction.** If simple effects or other extra comparisons are run, the p-level must be adjusted (Bonferroni). Effects that are only significant without adjustment must not be reported as significant.
 - **Assumptions for every ANOVA**, including the questionnaire ANOVA:
   - Report normality, e.g. Shapiro–Wilk.

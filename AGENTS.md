@@ -136,7 +136,11 @@ removed from the questions pipeline since exp_data already filters those subject
 
 ## Write-up status (as of this session)
 
-All four results files (`texts/_02.1.exp1_full.md`, `_02.2.exp2_full_RAW.md`, `_02.3.exp3_full_RAW.md`,
+**Experiment 1 (2026-12-26):** the current chapter is `texts/stat_results/exp1_results_v1.2.md` (Method + Results
+and Discussion, rewritten to Armina's rules; in the build as Section 4.2), with `exp1_supplementary.md` beside it.
+The old `_02.1.exp1_full.md` is archived in `texts/archive/` — don't edit it.
+
+All four results files (`texts/archive/_02.1.exp1_full_OLD.md`, `_02.2.exp2_full_RAW.md`, `_02.3.exp3_full_RAW.md`,
 `_02.4.q_data_cross_experiment_results_RAW.md`, `_02.4.rt_cross_experiment_results_RAW.md`) have been
 through a full number-by-number audit against their JASP/CSV sources and had every discrepancy found
 fixed. Treat them as currently accurate, but **any future edit should still be re-verified against

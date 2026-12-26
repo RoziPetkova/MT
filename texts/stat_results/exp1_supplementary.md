@@ -12,6 +12,14 @@ Finally, the sensitivity analysis for the Gaze Congruency × Action Consistency 
 
 It should be noted that retrospective power values are reported as supplementary information only. The primary basis for interpretation remains the effect sizes reported in the main text.
 
+## Normality of reaction times and ratings
+
+Figure S1 shows normal Q-Q plots for the mean reaction times in the six conditions and for the ratings of the three sense-of-agency questions in the three action conditions. Points that lie close to the line indicate a normal distribution. The reaction times followed the line closely in all six conditions, whereas the ratings deviated from it, mainly because many participants used the lowest point of the scale in the control condition and the highest point in the consistent condition.
+
+![](exp1_v1.2_media/media/fig_s1_qq_plots.png)
+
+Figure S1: Normal Q-Q plots of the mean reaction times (top two rows) and the sense-of-agency ratings (bottom three rows) in each action condition, with the Shapiro-Wilk test for each distribution.
+
 ## Correlations between reaction times and initiation time
 
 Pearson correlations were computed between the six condition-level reaction times and the mean action initiation time (Table S1). The reaction times were strongly correlated across all conditions, reflecting stable individual differences in response speed. Initiation time correlated significantly with reaction times only in the two control conditions.
@@ -29,3 +37,27 @@ Table S1: Pearson correlations between condition-level reaction times and mean a
 | 7. Initiation time | 0.23 | 0.10 | 0.35\* | 0.13 | 0.21 | 0.37\* |
 
 *Note.* N = 41. Values are Pearson's r. \* p < 0.05, \*\*\* p < 0.001. In the control condition, no direction-selection response was made; the interval before the gaze shift was a randomly generated delay (350–550 ms) rather than an initiation time.
+
+## Gaze-cueing effect within each action condition
+
+Although the Gaze Congruency × Action Consistency interaction was not significant, the gaze-cueing effect was also examined within each action condition, using the Bonferroni post-hoc comparisons of the interaction (corrected for all pairs of the six conditions). These comparisons are exploratory. In the consistent condition, responses were 15 ms faster in congruent (M = 501 ms) than in incongruent trials (M = 516 ms; p = 0.018, Cohen's d = 0.18). In the control condition (M = 522 vs. 536 ms; p = 0.363, d = 0.15) and in the inconsistent condition (M = 512 vs. 517 ms; p = 1.000, d = 0.06), the difference was not significant. Thus, after correction for multiple comparisons, a reliable gaze-cueing effect was found only when the gaze followed the participant's own choice.
+
+## Correlations between the sense-of-agency questions
+
+To examine whether the three questions measured the same experience, their ratings were correlated within each action condition (Table S2). Because some participants used the upper part of the rating scale and others the lower part, each participant's rating on a question was first expressed relative to their own average rating on that question across the three conditions. The correlations therefore show whether participants who rated a condition above their own average on one question also did so on the others.
+
+In the two action conditions, all three questions were significantly correlated, most strongly in the consistent condition. In the control condition, only the controlled and predicted questions remained strongly correlated, whereas the caused question was only weakly related to the controlled question and unrelated to the predicted question. The degree to which the three questions go together thus depends on the condition, which supports the conclusion that they capture partly different aspects of explicit sense of agency.
+
+Table S2: Pearson correlations between the three sense-of-agency questions within each action condition.
+
+| Questions | Consistent | Inconsistent | Control |
+|:---|:---:|:---:|:---:|
+| Caused – Controlled | 0.79\*\*\* | 0.58\*\*\* | 0.33\* |
+| Caused – Predicted | 0.70\*\*\* | 0.39\* | 0.14 |
+| Controlled – Predicted | 0.75\*\*\* | 0.74\*\*\* | 0.77\*\*\* |
+
+*Note.* N = 41. Values are Pearson's r, computed on ratings expressed relative to each participant's own average rating on that question. \* p < 0.05, \*\*\* p < 0.001.
+
+## Relationship between the sense-of-agency ratings and the gaze-cueing effect
+
+Finally, it was examined whether participants who reported a stronger sense of agency in a condition also showed a larger gaze-cueing effect in that condition. For each participant and condition, the three ratings were averaged (after the same correction for individual scale use as above), and the gaze-cueing effect was standardized as Cohen's d. The two measures were not related in any condition: consistent, r = 0.13, p = 0.432; inconsistent, r = −0.08, p = 0.623; control, r = 0.14, p = 0.373.

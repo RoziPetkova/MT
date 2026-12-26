@@ -132,5 +132,32 @@ style(ax, "Mean rating (1–7)")
 fig.tight_layout()
 fig.savefig(os.path.join(OUT, "fig3_soa_ratings.png"))
 
+# ---- Figure S1: normal Q-Q plots for all RT cells and all rating cells ---------
+rows = [("RT, congruent", ["cong_cons", "cong_incons", "cong_ctrl"]),
+        ("RT, incongruent", ["incong_cons", "incong_incons", "incong_ctrl"]),
+        ("Caused", ["consistent_caused", "inconsistent_caused", "control_caused"]),
+        ("Controlled", ["consistent_control", "inconsistent_control", "control_control"]),
+        ("Predicted", ["consistent_predict", "inconsistent_predict", "control_predict"])]
+fig, axes = plt.subplots(len(rows), 3, figsize=(6.5, 9.5), dpi=300)
+for r, (rname, cols) in enumerate(rows):
+    for c, col in enumerate(cols):
+        ax = axes[r, c]
+        (osm, osr), (slope, icpt, _) = stats.probplot(d[col], dist="norm")
+        ax.plot(osm, slope * osm + icpt, color="#8a8a85", lw=1)
+        ax.scatter(osm, osr, s=9, color=BLUE, edgecolor="white", linewidth=0.3, zorder=3)
+        w, p = stats.shapiro(d[col])
+        ptxt = "p < 0.001" if p < 0.001 else f"p = {p:.3f}"
+        ax.text(0.04, 0.96, f"W = {w:.2f}, {ptxt}", transform=ax.transAxes,
+                va="top", fontsize=7.5)
+        ax.tick_params(labelsize=7.5)
+        if r == 0:
+            ax.set_title(ACTIONS[c], fontsize=10)
+        if c == 0:
+            ax.set_ylabel(rname + ("\n(ms)" if rname.startswith("RT") else "\n(rating)"), fontsize=9)
+        if r == len(rows) - 1:
+            ax.set_xlabel("Theoretical quantiles", fontsize=8.5)
+fig.tight_layout()
+fig.savefig(os.path.join(OUT, "fig_s1_qq_plots.png"))
+
 print("predicted RT (rows: fast/avg/slow; cols: cons/incons/ctrl)\n", pred.round(0))
 print("saved to", OUT)
