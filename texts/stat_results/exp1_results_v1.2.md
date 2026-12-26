@@ -1,12 +1,12 @@
 ### Participants and data exclusion
 
-The initial sample consisted of 55 participants. Fourteen participants were excluded, leaving a final sample of 41 ($M_{age}$= 22.54, *SD* = 5.68, 9 male, 32 female). Three participants were excluded because of technical issues during data collection and were not present in the dataset. Eight participants were excluded because their accuracy in the main experimental phase was below 85%. Two other participants were excluded based on predefined questionnaire data-quality criteria; the criterion used was invariant responding, defined as low response variance or 75% or more identical responses combined with a low condition-level response range, and was treated as evidence of non-engaged or automated responding (Meade & Craig, 2012). One further participant was excluded because their overall mean reaction time (747 ms) exceeded the group mean by more than 2 standard deviations (group *M* = 523 ms, *SD* = 89 ms; cutoff = 701 ms). This 2 *SD* criterion was the same as in the pilot study (Petkova & Janyan, 2026).
+The initial sample consisted of 55 participants. Fourteen participants were excluded, leaving a final sample of 41 ($M_{age}$ = 22.54, *SD* = 5.68, 9 male, 32 female). Three participants were excluded because of technical issues during data collection and were not present in the dataset. Eight participants were excluded because their accuracy in the main experimental phase was below 85%. Two other participants were excluded based on predefined questionnaire data-quality criteria; the criterion used was invariant responding, defined as low response variance or 75% or more identical responses combined with a low condition-level response range, and was treated as evidence of non-engaged or automated responding (Meade & Craig, 2012). One further participant was excluded because their overall mean reaction time (747 ms) exceeded the group mean by more than 2 standard deviations (group *M* = 523 ms, *SD* = 89 ms; cutoff = 701 ms). This 2 *SD* criterion was the same as in the pilot study (Petkova & Janyan, 2026).
 
 At the trial level, 5.85% of trials were error trials and were removed. Of the remaining trials, 0.20% (all coming from six participants) had reaction times below 200 ms and were excluded as implausible for this task. The cutoff was set after inspecting the reaction-time distributions of all three experiments, in which 200 ms emerged as the obvious lower border; the same cutoff was therefore used in all three experiments. Finally, 4.74% of the remaining trials were trimmed as reaction-time outliers, defined, as in the pilot study, as RTs deviating by more than 2 *SD* from the participant's mean in that condition. In total, 10.5% of all trials were excluded.
 
 ### Power analysis
 
-Retrospective power and sensitivity analyses were conducted in G\*Power 3.1.9.6 (Faul et al., 2007) for the main effects and the interaction of the 2 × 3 repeated-measures design. Effect sizes for retrospective power were derived from the observed partial eta-squared values using $f = \sqrt{\eta_{p}^{2}/\left( 1 - \eta_{p}^{2} \right)}$. The following parameters were used: $N = 41$, $\alpha = 0.05$, and the correlation between a participant's reaction times in the different conditions (ρ), estimated from the data ($\rho = 0.887$ for Gaze, $\rho = 0.863$ for Action and $\rho = 0.876$ for the interaction). The Greenhouse-Geisser epsilon (ε) was entered as the nonsphericity correction ($\varepsilon = 0.727$ for Action and $\varepsilon = 0.992$ for the interaction). Sensitivity analyses were conducted for both main effects and for their interaction.
+Retrospective power and sensitivity analyses were conducted in G\*Power 3.1.9.6 (Faul et al., 2007) for the main effects and the interaction of the 2 × 3 repeated-measures design. Effect sizes for retrospective power (Cohen's f) were derived from the observed partial eta-squared values using $f = \sqrt{\eta_{p}^{2}/\left( 1 - \eta_{p}^{2} \right)}$. The following parameters were used: $N = 41$, $\alpha = 0.05$, and the correlation between a participant's reaction times in the different conditions (ρ), estimated from the data ($\rho = 0.887$ for Gaze Congruency, $\rho = 0.863$ for Action Consistency and $\rho = 0.876$ for the interaction). The Greenhouse-Geisser epsilon (ε), also estimated from the data, was entered as the nonsphericity correction ($\varepsilon = 0.727$ for Action Consistency and $\varepsilon = 0.992$ for the interaction). Sensitivity analyses were conducted for both main effects and for their interaction.
 
 The sensitivity analysis for the Gaze Congruency main effect (2 measurements, $N = 41$, $\alpha = 0.05$, power = 0.80, $\rho = 0.887$, $\varepsilon = 1$) showed that the smallest detectable effect was $f = 0.112$, corresponding to $\eta_{p}^{2} = 0.012$. Therefore, the design had adequate sensitivity to detect even small gaze-cueing effects. The observed effect was considerably larger ($f = 0.597$, $\eta_{p}^{2} = 0.263$), for which retrospective power was approximately 1.00.
 
@@ -22,7 +22,7 @@ Before the main analyses, the assumptions of the repeated-measures ANOVA were ch
 
 ### Reaction times
 
-Reaction times were analyzed with a 2 (Gaze Congruency: congruent vs. incongruent) × 3 (Action Consistency: consistent, inconsistent, control) repeated-measures ANOVA. Condition-level means, standard deviations, and 95% confidence intervals are reported in Table 1. The gaze cueing effect, computed per participant as ${RT}_{incongruent} - {RT}_{congruent}$, is reported in Table 2.
+Reaction times were analyzed with a 2 (Gaze Congruency: congruent vs. incongruent) × 3 (Action Consistency: consistent, inconsistent, control) repeated-measures ANOVA. Condition-level means, standard deviations, and 95% confidence intervals are reported in Table 1. The gaze-cueing effect, computed per participant as ${RT}_{incongruent} - {RT}_{congruent}$, is reported in Table 2.
 
 Table 1: Mean RTs, standard deviations (SD) in parentheses, and 95% confidence intervals (CI) per condition, ms.
 
@@ -38,12 +38,12 @@ Table 1: Mean RTs, standard deviations (SD) in parentheses, and 95% confidence i
 | Control              | $$522\ (99),\ 490 - 553$$ | $$536\ (89),\ 508 - 564$$ |
 +----------------------+---------------------------+---------------------------+
 
-*Note*. N = 41. Values are rounded to the nearest millisecond.
+*Note.* N = 41. Values are rounded to the nearest millisecond.
 
-Table 2: Gaze cueing effect (GCE), standard deviations (SD) in parentheses, and 95% confidence intervals (CI) by action consistency, ms.
+Table 2: Gaze-cueing effect (GCE), standard deviations (SD) in parentheses, and 95% confidence intervals (CI) by action consistency, ms.
 
   ------------------------------------------------------
-        **Action**               **Gaze cueing**
+        **Action**                   **GCE**
   ----------------------- ------------------------------
         Consistent            $$15\ (28),\ 6 - 24$$
 
@@ -52,7 +52,7 @@ Table 2: Gaze cueing effect (GCE), standard deviations (SD) in parentheses, and 
           Control              $$14\ (39),\ 2 - 26$$
   ------------------------------------------------------
 
-*Note.* $N = 41$*.* The gaze cueing effect was computed per participant as $RT_{\text{incongruent}} - RT_{\text{congruent}}$. Positive values indicate slower responses in incongruent than in congruent trials. Values are rounded to the nearest millisecond.
+*Note.* N = 41. The gaze-cueing effect was computed per participant as $RT_{\text{incongruent}} - RT_{\text{congruent}}$. Positive values indicate slower responses in incongruent than in congruent trials. Values are rounded to the nearest millisecond.
 
 The ANOVA obtained a significant main effect of Gaze Congruency, F(1, 40) = 14.25, p \< 0.001, $\eta_{p}^{2}$ = 0.263, which suggests that target discrimination was faster in congruent (M = 511 ms) than in incongruent trials (M = 523 ms). The main effect of Action Consistency was also significant, F(1.45, 58.15) = 5.38, p = 0.014, $\eta_{p}^{2}$ = 0.118. Bonferroni post-hoc comparisons showed that the control condition (M = 529 ms) was 20 ms slower than the consistent condition (M = 508 ms; p = 0.018, Cohen's d = 0.23). The inconsistent condition (M = 514 ms) did not differ significantly from either the control (p = 0.183, d = 0.17) or the consistent condition (p = 0.481, d = 0.07). The Gaze Congruency × Action Consistency interaction was not significant, F(1.98, 79.38) = 1.09, p = 0.341, $\eta_{p}^{2}$ = 0.027 (Figure 1), indicating that the gaze-cueing effect did not differ significantly across the Action Consistency conditions.
 
@@ -62,7 +62,7 @@ Figure 1: Mean reaction times by gaze congruency and action consistency. Vertica
 
 ### Reaction times controlling for initiation time (ANCOVA)
 
-Initiation time, the interval between the onset of the face and the participant's direction-selection response, reflects the preparation and prediction of the movement start. Because this timing preceded the gaze shift and the target, it could affect the subsequent reaction times. A repeated-measures ANCOVA was therefore conducted with each participant's mean initiation time as a covariate. Initiation time was centered (each participant's value minus the sample mean), as required for an ANCOVA with within-subject factors (Schneider et al., 2015): otherwise, the effects of Gaze Congruency and Action Consistency would be estimated for an initiation time of 0 ms, which is impossible; after centering, they refer to a participant with an average initiation time (Kraemer & Blasey, 2004).
+Initiation time, the interval between the onset of the face and the participant's direction-selection response, reflects the prediction of the movement start. Because this timing preceded the gaze shift and the target, it could affect the subsequent reaction times. A repeated-measures ANCOVA was therefore conducted with each participant's mean initiation time as a covariate. Initiation time was centered (each participant's value minus the sample mean), as required for an ANCOVA with within-subject factors (Schneider et al., 2015): otherwise, the effects of Gaze Congruency and Action Consistency would be estimated for an initiation time of 0 ms, which is impossible; after centering, they refer to a participant with an average initiation time (Kraemer & Blasey, 2004).
 
 The main effect of Gaze Congruency remained significant, $F\left( 1,39 \right) = 13.91$, $p < 0.001$, $\eta_{p}^{2} = 0.263$, and so did the main effect of Action Consistency, $F\left( 1.55,60.33 \right) = 6.22$, $p = 0.007$, $\eta_{p}^{2} = 0.137$. The Gaze Congruency × Action Consistency interaction remained non-significant, $F\left( 2,77.90 \right) = 1.12$, $p = 0.330$, $\eta_{p}^{2} = 0.028$. Controlling for initiation time thus removed a possible confound and slightly strengthened the Action Consistency effect ($\eta_{p}^{2}$ = 0.137 vs. 0.118 in the ANOVA), without revealing a modulation of the gaze-cueing effect by Action Consistency.
 
@@ -88,7 +88,7 @@ Table 3: Mean ratings, standard deviations (SD) in parentheses, and 95% confiden
    Predicted    $$4.84\ (1.47),\ 4.38 - 5.30$$   $$2.75\ (1.38),\ 2.31 - 3.19$$   $$2.60\ (1.29),\ 2.19 - 3.01$$
   ---------------------------------------------------------------------------------------------------------------
 
-*Note.* $N = 41$. Ratings were made on a 7-point Likert scale (1 = "I completely disagree", 7 = "I completely agree").
+*Note.* N = 41. Ratings were made on a 7-point Likert scale (1 = "I completely disagree", 7 = "I completely agree").
 
 ![](exp1_v1.2_media/media/image2.png){width="6.28125in" height="3.2055555555555557in"}
 
