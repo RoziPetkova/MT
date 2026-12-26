@@ -1,6 +1,6 @@
 # Guidelines for writing the Results sections
 
-These guidelines are drawn from Armina's comments on the Experiment 1 results (Version 1.0, November 2026). They apply to every results text: Experiments 2 and 3 and the cross-experiment analysis.
+These guidelines are drawn from Armina's comments on two earlier versions of the Experiment 1 results (August and November 2026). They apply to every results text: Experiments 2 and 3 and the cross-experiment analysis.
 
 When in doubt, follow the model paper, **Petkova & Janyan (2026)**. Armina repeatedly asked for the tables and reporting to look like the ones there.
 
@@ -18,11 +18,14 @@ When in doubt, follow the model paper, **Petkova & Janyan (2026)**. Armina repea
   - shorthand such as "consistent — controlled/predicted r = .75"
 - **Every sentence must be understandable on its own.** If Armina has to ask "what does this mean?", rewrite it.
 - **Exclusions:** call the removal of RT outliers **trimming**. Give a reason for every exclusion criterion (why 2 SD, why 85 %), briefly or with a citation.
-- **Percentages of excluded trials:** if each step's percentage is taken from the trials left after the previous step, the steps can't be added up. Give the overall figure as a count of all trials ("740 of 7,056 trials, 10.5 %").
+- **Excluded trials: give percentages only, never numbers of trials.** If each step's percentage is taken from the trials left after the previous step, say "of the remaining trials", and don't add the steps up: compute the overall percentage of all trials separately.
+- **Fast-RT cutoff:** Armina notes that 200 ms isn't impossible, and that the usual cutoff is ≤ 100 ms. If 200 ms is kept, justify it.
 
 ## 2. Structure: sections and subsections
 
 - **Keep the section structure clean and consistent.** All headings at the same level should have the same format; use Word heading styles, not bold text or plain paragraphs.
+- **Order:** the power analysis goes at the beginning, before the main analyses.
+- **Never discuss descriptive statistics.** Report them (table), but don't describe them in a separate "Descriptives" part ("the fastest responses were…"). The descriptive table belongs in the ANOVA section, as in the pilot paper.
 - **Don't create a subsection for every step.** Armina rejected separate subsections for "Post-hoc comparisons" and "Simple main effects". Post-hoc results go in the same paragraph as the effect they explain.
 - **Say each result once.** Don't report the same post-hoc comparisons both in the main paragraph and again in a later subsection.
 - **Secondary analyses go to an appendix.** Examples are the correlation matrix of RTs and initiation time. In the text, summarise in one sentence and refer to the appendix.
@@ -42,12 +45,21 @@ When in doubt, follow the model paper, **Petkova & Janyan (2026)**. Armina repea
 ## 4. Reporting statistics
 
 - **Bonferroni correction for all post-hoc comparisons.** Say so once. Don't write "p_bonf" or "p_Bonferroni": the reader already knows.
-- **Greenhouse–Geisser correction wherever it applies**, including interactions, not only main effects. Report the corrected df.
-- **Exact values, not thresholds.** Write "Mauchly's test, p = .012", not "p < .05" or "p > .05". The exception is very small p-values: "p < .001".
+- **Greenhouse–Geisser correction on all effects with more than two levels**, including interactions, whether or not Mauchly's test is significant. Report the corrected df. This is Armina's comment #11 and the rule for all three experiments.
+  - In the assumption checks, write only one sentence: "The Greenhouse-Geisser correction was applied to all effects with more than two levels."
+  - Don't report Mauchly's test or ε there (Armina's #147: "report everywhere the greenhouse correction without mentioning anything"). ε appears only where it is an input, e.g. in the G*Power analysis.
+  - A 2-level factor has no sphericity: say so once ("Sphericity is not defined for Gaze Congruency, which has only two levels"), so the reader doesn't wonder why it has no correction.
+- **Transformations:** a reader may ask why RTs were not log- or inverse-transformed. Answer it in one clause, e.g. "the RTs did not deviate from normality, so no transformation was applied".
+- **Number format follows the pilot paper:**
+  - leading zeros (p = 0.014, ηp² = 0.118, r = 0.35)
+  - corrected df with two decimals, e.g. F(1.45, 58.15); a df that rounds to a whole number is written as one, e.g. F(2, 77.90)
+- **Exact values, not thresholds.** Write "p = 0.012", not "p < 0.05" or "p > 0.05". The exception is very small p-values: "p < 0.001".
+- **Post-hoc comparisons are reported as in the pilot paper:** the two means, the difference in ms, *p* and Cohen's *d*, e.g. "control (M = 529 ms) was 20 ms slower than consistent (M = 508 ms; p = 0.018, Cohen's d = 0.23)". Report Cohen's d as a positive value and give the direction in words, as in the pilot. JASP's sign depends on its own condition order and will often contradict the sentence. Give no CI for the difference: CIs belong in the descriptive tables. For non-significant comparisons, give only the means, *p* and *d*, without the difference (pilot: "There was no difference between consistent and inconsistent conditions (p = 0.776)"). Never give a bare number without saying what it is.
+- **Round milliseconds to whole numbers** in the text and in the tables (e.g. "M = 529 ms"), following the style of the pilot paper. This is not an explicit comment from Armina. Round from the unrounded values, not from already-rounded ones.
 - **Always give means, not only differences.** When two conditions are compared, give both means (e.g. "consistent, M = 508.5 ms, vs. control, M = 528.7 ms").
 - **Be consistent about what you present.** If the analysis is run on means, present means. If it's run on difference scores, present differences. Don't mix the two, and don't always use ΔM.
-- **Every CI must say what it is a CI of**, e.g. "mean difference = −20.18 ms, 95 % CI of the difference [−37.57, −2.78]".
-- **Give the SD wherever you give a mean or a cutoff**, e.g. "cutoff = 701.1 ms (group M = …, SD = …)".
+- **Every CI must be clear about what it is a CI of.** If it isn't needed, as with post-hoc differences, leave it out.
+- **Give the SD wherever you give a mean or a cutoff**, e.g. "cutoff = 701 ms (group M = 523 ms, SD = 89 ms)".
 - **Explain every symbol once in words**, e.g. "the correlation among the repeated measures (ρ)" or "ε, the Greenhouse–Geisser estimate". Explain each value you enter in a power analysis, and say why it was used for the main effects and the interaction.
 - **No simple main effects after a non-significant interaction.** If simple effects or other extra comparisons are run, the p-level must be adjusted (Bonferroni). Effects that are only significant without adjustment must not be reported as significant.
 - **Assumptions for every ANOVA**, including the questionnaire ANOVA:
@@ -55,7 +67,9 @@ When in doubt, follow the model paper, **Petkova & Janyan (2026)**. Armina repea
   - For Likert ratings, say why a parametric ANOVA was used rather than a non-parametric test. A reader will ask.
 - **Covariates:**
   - Explain why the covariate is in the model (Armina asked why initiation time and not something else).
-  - If the covariate is centered, center it everywhere it's used and explain why in one plain sentence.
+  - Keep the reason short and focused. For initiation time, the main idea is that it reflects the prediction of the movement start. Don't list many possible processes (intention formation, motor readiness, …): that can't be analysed or interpreted.
+  - Armina suggests discussing that the main effect of Action Consistency may mean that this prediction "works" better in the consistent condition.
+  - If the covariate is centered, center it everywhere it's used and explain why in one plain sentence. Centering is required in an ANCOVA with within-subject factors: otherwise the within-subject effects are estimated for a covariate value of 0 (e.g., an initiation time of 0 ms) and change depending on centering. Cite Schneider, Avivi-Reich & Mozuraitis (2015, p. 7) and Kraemer & Blasey (2004).
   - Comment on what the ANCOVA changes compared with the ANOVA, e.g. "removing a possible confound slightly strengthened the effects".
 - **Leave out results you can't explain clearly.** If a result can't be put in plain words, it belongs in the appendix or nowhere.
 
