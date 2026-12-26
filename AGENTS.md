@@ -67,6 +67,18 @@ effect (RT, or its *d*) as an implicit measure or indicator of SoA in the write-
 vaguely that it may reflect agency-related processes. The only SoA measure is the explicit Likert
 ratings.
 
+**Spelling rule (user, 2026-12-26):** the whole thesis uses **American English** (analyzed, centered,
+color, behavior, -ize/-ization, judgment, labeled). It was chosen because it required the fewest changes:
+a count across the chapters found American forms in the majority. Quotations and reference titles keep
+their original spelling.
+
+**Factor names (user, 2026-12-26):** in the results, the two RT factors are always **Gaze Congruency**
+and **Action Consistency** (capitalized as factor names). Action–outcome consistency (AOC) is the concept
+introduced in the Introduction. Don't switch between "gaze cueing", "action-outcome consistency",
+"Gaze" and "Action" for the factors. "Gaze-cueing effect" (GCE) is the effect, not the factor.
+
+Results sections also follow `texts/guidelines_results_writing.md` (Armina's reporting rules).
+
 Exp2's direction-selection response is a **single discrete mouse click**, hit-tested against two
 static zones at click time — there is no continuous cursor-trajectory data in the export, despite
 the "richer/continuous movement" framing used in some theoretical discussion (that framing is about

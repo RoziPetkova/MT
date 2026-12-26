@@ -75,6 +75,9 @@ When in doubt, follow the model paper, **Petkova & Janyan (2026)**. Armina repea
 
 ## 5. Project-wide rules (from the thesis, not only Armina's comments)
 
+- **Spelling: American English** throughout the thesis (analyzed, centered, color, behavior, -ize). Quotations and reference titles keep their original spelling.
+- **Factor names:** always **Gaze Congruency** and **Action Consistency** (capitalized). Don't switch to "gaze cueing", "action-outcome consistency", "Gaze" or "Action". Action–outcome consistency (AOC) is the concept from the Introduction. The gaze-cueing effect (GCE) is the effect, not the factor.
+
 - The experiments differ in **range of motion** (keypress → mouse click → touchscreen tap). Never call this "movement modality", and never call Experiment 3 "pointing".
 - **The gaze-cueing effect is not a measure of sense of agency.** Don't call it "implicit SoA". The only SoA measure is the questionnaire ratings.
 - **Every number must be checked against the JASP file or the data**, not copied from an earlier draft.
