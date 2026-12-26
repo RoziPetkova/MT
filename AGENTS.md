@@ -3,7 +3,7 @@
 Read this before doing any work in this repo. It's written for any AI coding/writing agent
 (Claude Code, Cursor, Codex, etc.) picking up this project cold, on any machine.
 
-**Supersedes `CONTEXT.md`** (root) — that file is outdated (predates most of the pipeline work
+**Supersedes `archive/CONTEXT.md`** (moved out of the root 2026-12-26) — that file is outdated (predates most of the pipeline work
 below) and should not be trusted for current status. It may still contain useful historical
 detail on E-Prime column meanings / subject-ID mapping quirks if you need to go back to raw data.
 
