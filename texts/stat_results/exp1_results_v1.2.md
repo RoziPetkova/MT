@@ -18,7 +18,7 @@ It should be noted that retrospective power values are reported as supplementary
 
 ### Assumption checks
 
-Before the main analyses, the assumptions of the repeated-measures ANOVA were checked (Field, 2018). Shapiro-Wilk tests on the reaction times in each of the six conditions indicated no significant deviation from normality (all $W \geq 0.963$, all $p \geq 0.203$), and visual inspection of Q-Q plots supported this conclusion; the reaction times were therefore analyzed without transformation (e.g., logarithmic). After the exclusion of the participant with an extreme overall mean RT (\> 2 *SD*), no univariate outliers remained in the final sample (all $\mid z \mid < 3.29$). The Greenhouse-Geisser correction was applied to all effects with more than two levels. Sphericity is not defined for Gaze Congruency, which has only two levels.
+Before the main analyses, the assumptions of the repeated-measures ANOVA were checked. Shapiro-Wilk tests on the reaction times in each of the six conditions indicated no significant deviation from normality (all $W \geq 0.963$, all $p \geq 0.203$), and visual inspection of Q-Q plots supported this conclusion; the reaction times were therefore analyzed without transformation (e.g., logarithmic). After the exclusion of the participant with an extreme overall mean RT (\> 2 *SD*), no univariate outliers remained in the final sample (all $\mid z \mid < 3.29$). The Greenhouse-Geisser correction was applied to all effects with more than two levels. Sphericity is not defined for Gaze Congruency, which has only two levels.
 
 ### Reaction times
 
