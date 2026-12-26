@@ -77,6 +77,9 @@ and **Action Consistency** (capitalized as factor names). Action–outcome consi
 introduced in the Introduction. Don't switch between "gaze cueing", "action-outcome consistency",
 "Gaze" and "Action" for the factors. "Gaze-cueing effect" (GCE) is the effect, not the factor.
 
+**Table notes (user, 2026-12-26):** every table in the thesis has a key in its note saying what the
+numbers in a cell are, e.g. "*Note.* N = 41. Values are M (SD), 95% CI, in ms."
+
 Results sections also follow `texts/guidelines_results_writing.md` (Armina's reporting rules).
 
 Exp2's direction-selection response is a **single discrete mouse click**, hit-tested against two

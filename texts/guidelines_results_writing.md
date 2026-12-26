@@ -25,6 +25,7 @@ When in doubt, follow the model paper, **Petkova & Janyan (2026)**. Armina repea
 
 - **Keep the section structure clean and consistent.** All headings at the same level should have the same format; use Word heading styles, not bold text or plain paragraphs.
 - **Order:** the power analysis goes at the beginning, before the main analyses.
+- **Power analysis, pilot style:** two or three sentences in the main text: the software, N, α, power, the smallest detectable f for each effect, and the observed f values. The detailed parameters (ρ, ε, formula, retrospective power) go in the supplementary materials.
 - **Never discuss descriptive statistics.** Report them (table), but don't describe them in a separate "Descriptives" part ("the fastest responses were…"). The descriptive table belongs in the ANOVA section, as in the pilot paper.
 - **Don't create a subsection for every step.** Armina rejected separate subsections for "Post-hoc comparisons" and "Simple main effects". Post-hoc results go in the same paragraph as the effect they explain.
 - **Say each result once.** Don't report the same post-hoc comparisons both in the main paragraph and again in a later subsection.
@@ -37,9 +38,11 @@ When in doubt, follow the model paper, **Petkova & Janyan (2026)**. Armina repea
   - Action Consistency in the rows, Gaze Congruency in the columns (or the other way round, but always a crossed table)
   - not a long list of one row per condition with many columns
 - **The caption goes on the same line as the table number:** "Table 1: Mean RTs, standard deviations (SD) in parentheses, and 95 % confidence intervals (CI) per condition, ms." Use the same punctuation after the number in every caption.
+- **Every table in the thesis has a key in its note** saying what the numbers in a cell are, e.g. "*Note.* N = 41. Values are M (SD), 95% CI, in ms." or "Values are Pearson's r." A reader must understand a cell without reading the caption sentence.
 - **The table note should make the table self-explanatory.** For example, give the rating scale (1 = "I completely disagree", 7 = "I completely agree") so the reader doesn't have to look for it in the text.
 - **Don't make a table for a few numbers.** Armina asked to remove the table of three pairwise comparisons and the ANCOVA summary table; those values go in the text.
 - **If a table is shown, don't repeat all of it in the text.** Summarise the most important results.
+- **Figures are made in Python, not exported from JASP**, so they all look the same. The script for Experiment 1 is `analysis_outputs/plots/make_exp1_figures.py`; copy it for Experiments 2 and 3. Error bars for repeated-measures means are 95% within-subject CIs, and the caption says so: "Vertical bars denote 95% within-subject confidence intervals (Cousineau, 2005; Morey, 2008)."
 - **Add figures where they help.** Armina asked for a figure of the questionnaire ratings by condition, and one showing how the covariate relates to RT in the ANCOVA. Figure captions follow the model paper: "Figure 1: … Vertical bars denote 95 % CI."
 
 ## 4. Reporting statistics
