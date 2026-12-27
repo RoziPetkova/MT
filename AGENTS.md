@@ -140,7 +140,12 @@ removed from the questions pipeline since exp_data already filters those subject
 and Discussion, rewritten to Armina's rules; in the build as Section 4.2), with `exp1_supplementary.md` beside it.
 The old `_02.1.exp1_full.md` is archived in `texts/archive/` — don't edit it.
 
-All four results files (`texts/archive/_02.1.exp1_full_OLD.md`, `_02.2.exp2_full_RAW.md`, `_02.3.exp3_full_RAW.md`,
+**Experiment 2 (2026-12-27):** v1 chapter `texts/stat_results/exp2_results_v1.md` (+ `exp2_supplementary.md`,
+figures from `analysis_outputs/plots/make_exp2_figures.py`), built from the RAW draft and checked against JASP/CSV; in the
+build as Section 4.3. The old `_02.2.exp2_full_RAW.md` is archived in `texts/archive/`. G*Power sensitivity values still
+open (marked XXX).
+
+All four results files (`texts/archive/_02.1.exp1_full_OLD.md`, `texts/archive/_02.2.exp2_full_RAW.md`, `_02.3.exp3_full_RAW.md`,
 `_02.4.q_data_cross_experiment_results_RAW.md`, `_02.4.rt_cross_experiment_results_RAW.md`) have been
 through a full number-by-number audit against their JASP/CSV sources and had every discrepancy found
 fixed. Treat them as currently accurate, but **any future edit should still be re-verified against

@@ -40,11 +40,11 @@ FILES = [
     # Experiment chapters are written with "# Experiment n" at the top; shift_headings
     # moves them one level down so they sit under "# Experiments" from the Rationale file.
     ("stat_results/exp1_results_v1.2.md", {"shift_headings": 1}),
+    ("stat_results/exp2_results_v1.md", {"shift_headings": 1}),
 ]
 
 # Placeholders appended after the last file. (level, title)
 PLACEHOLDERS = [
-    (2, "Experiment 2"),
     (2, "Experiment 3"),
     (2, "Cross-Experiment Analysis"),
     (1, "General Discussion"),
