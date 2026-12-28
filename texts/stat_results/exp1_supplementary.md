@@ -20,6 +20,10 @@ Figure S1 shows normal Q-Q plots for the mean reaction times in the six conditio
 
 Figure S1: Normal Q-Q plots of the mean reaction times (top two rows) and the sense-of-agency ratings (bottom three rows) in each action condition, with the Shapiro-Wilk test for each distribution.
 
+## Gaze-cueing effect as Cohen's d
+
+The gaze-cueing effect was also computed for each participant and action condition as Cohen's d: the difference between the mean reaction times in incongruent and congruent trials, divided by the pooled standard deviation of that participant's trials in the two conditions. This expresses each participant's effect relative to their own trial-to-trial variability. A repeated-measures ANOVA on d across the three action conditions corresponds to the Gaze Congruency × Action Consistency interaction. As in the analysis in milliseconds, it was not significant, F(2.00, 79.94) = 1.77, p = 0.177, $\eta_{p}^{2}$ = 0.042. Tested against zero (Bonferroni-corrected for the three conditions), the gaze-cueing effect was significant in the consistent condition (M = 0.19, p = 0.001) and not in the inconsistent condition (M = 0.06, p = 0.614). Unlike in milliseconds with the same correction (p = 0.073), it was also significant in the control condition (M = 0.16, p = 0.028).
+
 ## Correlations between reaction times and initiation time
 
 Pearson correlations were computed between the six condition-level reaction times and the mean action initiation time (Table S1). The reaction times were strongly correlated across all conditions, reflecting stable individual differences in response speed. Initiation time correlated significantly with reaction times only in the two control conditions.
