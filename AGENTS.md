@@ -145,6 +145,10 @@ figures from `analysis_outputs/plots/make_exp2_figures.py`), built from the RAW 
 build as Section 4.3. The old `_02.2.exp2_full_RAW.md` is archived in `texts/archive/`. G*Power sensitivity values still
 open (marked XXX).
 
+**Experiment 3 and cross-experiment (2026-12-28):** `texts/stat_results/exp3_results_v1.md` (+ supplementary; Section 4.4) and
+`texts/stat_results/cross_exp_results_v1.md` (+ supplementary; Section 4.5), checked against JASP/CSV. Exp3 RAW archived; the `_02.4.*_RAW.md`
+cross-experiment drafts are superseded by the new chapter. Status and open items: `texts/0.thesis_knowledge_base.md` §9.
+
 All four results files (`texts/archive/_02.1.exp1_full_OLD.md`, `texts/archive/_02.2.exp2_full_RAW.md`, `_02.3.exp3_full_RAW.md`,
 `_02.4.q_data_cross_experiment_results_RAW.md`, `_02.4.rt_cross_experiment_results_RAW.md`) have been
 through a full number-by-number audit against their JASP/CSV sources and had every discrepancy found
