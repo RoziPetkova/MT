@@ -1,0 +1,60 @@
+# Cross-Experiment Analysis: Supplementary materials
+
+## Mixed ANOVA on log-transformed reaction times
+
+The 2 (Gaze Congruency) × 3 (Action Consistency) × 3 (Experiment) mixed ANOVA was repeated on log-transformed reaction times. The results matched the analysis in milliseconds, except that the three-way interaction was significant.
+
+Table S1: Mixed ANOVA on log-transformed reaction times.
+
+| Effect | F | p | $\eta_{p}^{2}$ |
+|:---|:---:|:---:|:---:|
+| Experiment | F(2, 135) = 0.06 | 0.941 | 0.001 |
+| Gaze Congruency | F(1, 135) = 46.39 | \< 0.001 | 0.256 |
+| Gaze Congruency × Experiment | F(2, 135) = 0.43 | 0.648 | 0.006 |
+| Action Consistency | F(1.49, 201.34) = 21.92 | \< 0.001 | 0.140 |
+| Action Consistency × Experiment | F(2.98, 201.34) = 0.94 | 0.421 | 0.014 |
+| Gaze Congruency × Action Consistency | F(1.89, 255.30) = 25.32 | \< 0.001 | 0.158 |
+| Gaze Congruency × Action Consistency × Experiment | F(3.78, 255.30) = 2.91 | 0.025 | 0.041 |
+
+*Note.* N = 138. Greenhouse-Geisser-corrected degrees of freedom for effects with more than two levels.
+
+## Sense-of-agency ratings: descriptive statistics and full results
+
+Table S2: Mean ratings, standard deviations (SD) in parentheses, and 95% CIs by action consistency, question and experiment.
+
+| Action Consistency | Question | Experiment 1 (keypress) | Experiment 2 (mouse click) | Experiment 3 (touchscreen tap) |
+|:---|:---|:---:|:---:|:---:|
+| Consistent | Caused | 5.70 (1.20), 5.32–6.08 | 3.88 (1.59), 3.41–4.34 | 3.56 (1.62), 3.09–4.02 |
+| | Controlled | 4.39 (1.76), 3.84–4.95 | 3.32 (1.35), 2.92–3.71 | 3.55 (1.63), 3.08–4.02 |
+| | Predicted | 4.84 (1.47), 4.37–5.30 | 3.69 (1.14), 3.36–4.02 | 3.67 (1.47), 3.25–4.09 |
+| | Mean of the three | 4.98 (1.18), 4.60–5.35 | 3.63 (1.00), 3.34–3.92 | 3.59 (1.38), 3.20–3.99 |
+| Inconsistent | Caused | 4.45 (1.94), 3.84–5.07 | 3.76 (1.53), 3.31–4.20 | 3.08 (1.40), 2.68–3.48 |
+| | Controlled | 2.40 (1.34), 1.98–2.83 | 3.07 (1.27), 2.70–3.44 | 2.92 (1.19), 2.58–3.27 |
+| | Predicted | 2.75 (1.38), 2.31–3.18 | 3.40 (1.04), 3.10–3.70 | 3.03 (1.06), 2.73–3.34 |
+| | Mean of the three | 3.20 (1.16), 2.83–3.57 | 3.41 (0.89), 3.15–3.67 | 3.01 (0.92), 2.75–3.28 |
+| Control | Caused | 1.74 (1.08), 1.39–2.08 | 2.18 (1.07), 1.87–2.49 | 2.07 (1.11), 1.75–2.39 |
+| | Controlled | 1.52 (0.88), 1.25–1.80 | 2.30 (1.33), 1.91–2.69 | 2.29 (1.42), 1.88–2.69 |
+| | Predicted | 2.60 (1.29), 2.19–3.01 | 2.98 (1.24), 2.62–3.34 | 2.82 (1.39), 2.42–3.22 |
+| | Mean of the three | 1.95 (0.90), 1.67–2.24 | 2.49 (1.02), 2.19–2.78 | 2.39 (1.15), 2.06–2.72 |
+
+*Note.* N = 41, 48 and 49. Values are M (SD), 95% CI of the mean. Ratings were made on a 7-point Likert scale (1 = "I completely disagree", 7 = "I completely agree").
+
+Table S3: Mixed ANOVA on the sense-of-agency ratings.
+
+| Effect | F | p | $\eta_{p}^{2}$ |
+|:---|:---:|:---:|:---:|
+| Experiment | F(2, 135) = 2.41 | 0.093 | 0.035 |
+| Question | F(1.86, 251.28) = 15.30 | \< 0.001 | 0.102 |
+| Question × Experiment | F(3.72, 251.28) = 6.39 | \< 0.001 | 0.086 |
+| Action Consistency | F(1.87, 252.99) = 145.15 | \< 0.001 | 0.518 |
+| Action Consistency × Experiment | F(3.75, 252.99) = 18.26 | \< 0.001 | 0.213 |
+| Question × Action Consistency | F(2.44, 330.06) = 44.25 | \< 0.001 | 0.247 |
+| Question × Action Consistency × Experiment | F(4.89, 330.06) = 5.61 | \< 0.001 | 0.077 |
+
+*Note.* N = 138. Greenhouse-Geisser-corrected degrees of freedom for effects with more than two levels.
+
+Levene's tests showed unequal variances between the experiments in two of the nine conditions (inconsistent–caused, p = 0.007; control–controlled, p = 0.003; all other p ≥ 0.071). The comparisons between the experiments were therefore repeated with Mann-Whitney U tests (same Bonferroni correction), which gave the same pattern of results with three exceptions, all involving the controlled question. In the consistent condition, the difference between Experiments 1 and 2 was significant in the parametric (p = 0.047) but not in the non-parametric test (p = 0.074). In the control condition, Experiment 1 was rated lower than Experiments 2 and 3 in the non-parametric tests (p = 0.008 and p = 0.049) but not in the parametric tests (p = 0.112 and p = 0.124): more than half of the participants in Experiment 1 (56%) rated this question at or near the lowest point of the scale, against 25% and 33% in Experiments 2 and 3, a shift that the rank-based test detected despite the larger spread of ratings in Experiments 2 and 3. These three results are not interpreted further.
+
+For the Question × Experiment interaction, the experiments were compared within each question (ratings averaged over the three action conditions; Bonferroni correction for nine comparisons). The caused question was rated 0.69 points higher in Experiment 1 (M = 3.96) than in Experiment 2 (M = 3.27; p = 0.019, d = 0.67) and 1.06 points higher than in Experiment 3 (M = 2.90; p \< 0.001, d = 1.02); Experiments 2 and 3 did not differ (p = 0.775, d = 0.35). The controlled and predicted questions did not differ between the experiments (all p = 1.000).
+
+For the three-way interaction, the experiments were compared for each question within each action condition (Bonferroni correction for 27 comparisons; Figure 2 in the main text). In the consistent condition, Experiment 1 was rated higher than both Experiment 2 and Experiment 3 on the caused question (5.70 vs. 3.88 and 3.56; both p \< 0.001, d = 1.22 and 1.43) and on the predicted question (4.84 vs. 3.69 and 3.67; p = 0.003 and p = 0.002, d = 0.84 and 0.86). In the inconsistent condition, Experiment 1 was rated higher than Experiment 3 on the caused question (4.45 vs. 3.08; p = 0.003, d = 0.85). No other comparison was significant, apart from the controlled question discussed above, and Experiments 2 and 3 did not differ in any condition or question (all p = 1.000).
