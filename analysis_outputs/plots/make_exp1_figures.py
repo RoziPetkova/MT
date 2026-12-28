@@ -71,6 +71,15 @@ cis = [ci[:3], ci[3:]]
 fig, ax = plt.subplots(figsize=(6, 4.2), dpi=300)
 line_plot(ax, means, cis, list(cols), [BLUE, ORANGE], ["o", "s"])
 style(ax, "Mean reaction time (ms)")
+# Significant gaze-cueing effects (congruent vs. incongruent), Bonferroni over all 15 pairs of the six cells,
+# from the JASP interaction post-hoc table (conditional table OFF). * p < .05, ** p < .01, *** p < .001 (as in the pilot).
+STARS = {"Consistent": "*"}  # p = 0.018 (exploratory; interaction n.s.)
+for j, a in enumerate(ACTIONS):
+    if a in STARS:
+        y0, y1 = sorted([means[0][j], means[1][j]])
+        xb = j + 0.13
+        ax.plot([xb - 0.03, xb, xb, xb - 0.03], [y0, y0, y1, y1], color="black", lw=0.9)
+        ax.text(xb + 0.03, (y0 + y1) / 2, STARS[a], ha="left", va="center", fontsize=13)
 fig.tight_layout()
 fig.savefig(os.path.join(OUT, "fig1_rt_gaze_action.png"))
 

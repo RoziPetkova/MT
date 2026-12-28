@@ -28,12 +28,12 @@ Table S1: Pearson correlations between condition-level reaction times and mean a
 
 | Variable | 1 | 2 | 3 | 4 | 5 | 6 |
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
-| 1. Congruent – Consistent | — | | | | | |
-| 2. Congruent – Inconsistent | 0.93\*\*\* | — | | | | |
-| 3. Congruent – Control | 0.86\*\*\* | 0.82\*\*\* | — | | | |
-| 4. Incongruent – Consistent | 0.95\*\*\* | 0.92\*\*\* | 0.84\*\*\* | — | | |
-| 5. Incongruent – Inconsistent | 0.94\*\*\* | 0.92\*\*\* | 0.81\*\*\* | 0.89\*\*\* | — | |
-| 6. Incongruent – Control | 0.86\*\*\* | 0.82\*\*\* | 0.92\*\*\* | 0.84\*\*\* | 0.83\*\*\* | — |
+| 1. Consistent – Congruent | — | | | | | |
+| 2. Inconsistent – Congruent | 0.93\*\*\* | — | | | | |
+| 3. Control – Congruent | 0.86\*\*\* | 0.82\*\*\* | — | | | |
+| 4. Consistent – Incongruent | 0.95\*\*\* | 0.92\*\*\* | 0.84\*\*\* | — | | |
+| 5. Inconsistent – Incongruent | 0.94\*\*\* | 0.92\*\*\* | 0.81\*\*\* | 0.89\*\*\* | — | |
+| 6. Control – Incongruent | 0.86\*\*\* | 0.82\*\*\* | 0.92\*\*\* | 0.84\*\*\* | 0.83\*\*\* | — |
 | 7. Initiation time | 0.23 | 0.10 | 0.35\* | 0.13 | 0.21 | 0.37\* |
 
 *Note.* N = 41. Values are Pearson's r. \* p < 0.05, \*\*\* p < 0.001. In the control condition, no direction-selection response was made; the interval before the gaze shift was a randomly generated delay (350–550 ms) rather than an initiation time.
@@ -44,7 +44,7 @@ Although the Gaze Congruency × Action Consistency interaction was not significa
 
 ## Chosen side and gazed-at side
 
-In the two action conditions, the four cells can also be described by where the target appeared relative to the side the participant had chosen and the side the face looked at. In congruent–consistent trials, the gaze followed the choice and the target appeared on that side, so it was on both sides (M = 501 ms). In incongruent–consistent trials, the gaze followed the choice but the target appeared on the other side, so it was on neither (M = 516 ms). In incongruent–inconsistent trials, the gaze went against the choice and the target appeared on the chosen side only (M = 517 ms), and in congruent–inconsistent trials, the target appeared on the gazed-at side only (M = 512 ms). Because the Gaze Congruency × Action Consistency interaction was not significant, these comparisons are exploratory; they use the same Bonferroni post-hoc comparisons (corrected for all pairs of the six conditions). Targets on both sides were responded to 16 ms faster than targets on the chosen side only (p = 0.015, d = 0.18) and 15 ms faster than targets on neither side (p = 0.018, d = 0.17; the gaze-cueing effect in the consistent condition above), but not significantly faster than targets on the gazed-at side only (p = 0.573, d = 0.12). Targets on the chosen side only, on the gazed-at side only and on neither side did not differ from one another (all p = 1.000). Thus, in Experiment 1, neither the choice alone nor the gaze alone produced a reliable advantage over targets on neither side; responses were faster only when the choice and the gaze pointed to the same side.
+In the two action conditions, the four cells can also be described by where the target appeared relative to the side the participant had chosen and the side the face looked at. In CONS-CONGR trials, the gaze followed the choice and the target appeared on that side, so it was on both sides (M = 501 ms). In CONS-INCONGR trials, the gaze followed the choice but the target appeared on the other side, so it was on neither (M = 516 ms). In INCONS-INCONGR trials, the gaze went against the choice and the target appeared on the chosen side only (M = 517 ms), and in INCONS-CONGR trials, the target appeared on the gazed-at side only (M = 512 ms). Because the Gaze Congruency × Action Consistency interaction was not significant, these comparisons are exploratory; they use the same Bonferroni post-hoc comparisons (corrected for all pairs of the six conditions). Targets on both sides were responded to 16 ms faster than targets on the chosen side only (p = 0.015, d = 0.18) and 15 ms faster than targets on neither side (p = 0.018, d = 0.17; the gaze-cueing effect in the consistent condition above), but not significantly faster than targets on the gazed-at side only (p = 0.573, d = 0.12). Targets on the chosen side only, on the gazed-at side only and on neither side did not differ from one another (all p = 1.000). Thus, in Experiment 1, neither the choice alone nor the gaze alone produced a reliable advantage over targets on neither side; responses were faster only when the choice and the gaze pointed to the same side.
 ## Correlations between the sense-of-agency questions
 
 To examine whether the three questions measured the same experience, their ratings were correlated within each action condition (Table S2). Because some participants used the upper part of the rating scale and others the lower part, each participant's rating on a question was first expressed relative to their own average rating on that question across the three conditions. The correlations therefore show whether participants who rated a condition above their own average on one question also did so on the others.

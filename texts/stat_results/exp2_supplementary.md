@@ -16,7 +16,7 @@ Retrospective power values are reported as supplementary information only. The p
 
 ## Normality of reaction times and ratings
 
-Figure S1 shows normal Q-Q plots for the mean reaction times in the six conditions and for the ratings of the three sense-of-agency questions in the three action conditions. Points that lie close to the line indicate a normal distribution. The reaction times followed the line closely in most conditions; where they deviated (congruent–consistent, incongruent–inconsistent and incongruent–control), the deviation was mainly in the lower tail, where the fastest participants' mean RTs lay above the line. A repeated-measures ANOVA on log-transformed reaction times gave the same pattern of results as the untransformed ANOVA: Gaze Congruency, F(1, 47) = 15.38, p \< 0.001; Action Consistency, F(1.38, 64.71) = 13.23, p \< 0.001; interaction, F(1.92, 90.10) = 14.13, p \< 0.001. The ratings deviated from the line only in the control condition, mainly because many participants used the lowest point of the scale there.
+Figure S1 shows normal Q-Q plots for the mean reaction times in the six conditions and for the ratings of the three sense-of-agency questions in the three action conditions. Points that lie close to the line indicate a normal distribution. The reaction times followed the line closely in most conditions; where they deviated (CONS-CONGR, INCONS-INCONGR and CTRL-INCONGR), the deviation was mainly in the lower tail, where the fastest participants' mean RTs lay above the line. A repeated-measures ANOVA on log-transformed reaction times gave the same pattern of results as the untransformed ANOVA: Gaze Congruency, F(1, 47) = 15.38, p \< 0.001; Action Consistency, F(1.38, 64.71) = 13.23, p \< 0.001; interaction, F(1.92, 90.10) = 14.13, p \< 0.001. The ratings deviated from the line only in the control condition, mainly because many participants used the lowest point of the scale there.
 
 ![](exp2_v1_media/media/fig_s1_qq_plots.png)
 
@@ -30,12 +30,12 @@ Table S1: Pearson correlations between condition-level reaction times and mean a
 
 | Variable | 1 | 2 | 3 | 4 | 5 | 6 |
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
-| 1. Congruent – Consistent | — | | | | | |
-| 2. Congruent – Inconsistent | 0.93\*\*\* | — | | | | |
-| 3. Congruent – Control | 0.86\*\*\* | 0.88\*\*\* | — | | | |
-| 4. Incongruent – Consistent | 0.94\*\*\* | 0.96\*\*\* | 0.88\*\*\* | — | | |
-| 5. Incongruent – Inconsistent | 0.95\*\*\* | 0.90\*\*\* | 0.86\*\*\* | 0.93\*\*\* | — | |
-| 6. Incongruent – Control | 0.90\*\*\* | 0.91\*\*\* | 0.95\*\*\* | 0.90\*\*\* | 0.87\*\*\* | — |
+| 1. Consistent – Congruent | — | | | | | |
+| 2. Inconsistent – Congruent | 0.93\*\*\* | — | | | | |
+| 3. Control – Congruent | 0.86\*\*\* | 0.88\*\*\* | — | | | |
+| 4. Consistent – Incongruent | 0.94\*\*\* | 0.96\*\*\* | 0.88\*\*\* | — | | |
+| 5. Inconsistent – Incongruent | 0.95\*\*\* | 0.90\*\*\* | 0.86\*\*\* | 0.93\*\*\* | — | |
+| 6. Control – Incongruent | 0.90\*\*\* | 0.91\*\*\* | 0.95\*\*\* | 0.90\*\*\* | 0.87\*\*\* | — |
 | 7. Initiation time | 0.50\*\*\* | 0.54\*\*\* | 0.65\*\*\* | 0.51\*\*\* | 0.55\*\*\* | 0.65\*\*\* |
 
 *Note.* N = 48. Values are Pearson's r. \*\*\* p < 0.001. In the control condition, no direction-selection response was made; the interval before the gaze shift was a randomly generated delay (350–550 ms) rather than an initiation time.
