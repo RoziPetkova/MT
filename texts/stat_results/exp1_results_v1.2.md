@@ -22,9 +22,9 @@ Before the main analyses, the assumptions of the repeated-measures ANOVA were ch
 
 ### Reaction times
 
-Reaction times were analyzed with a 2 (Gaze Congruency: congruent vs. incongruent) × 3 (Action Consistency: consistent, inconsistent, control) repeated-measures ANOVA. Condition-level means, standard deviations, and 95% confidence intervals are reported in Table 1. The gaze-cueing effect, computed per participant as the reaction time in incongruent minus congruent trials, was 15 ms (*SD* = 28) in the consistent, 5 ms (*SD* = 34) in the inconsistent, and 14 ms (*SD* = 39) in the control condition.
+Reaction times were analyzed with a 2 (Gaze Congruency: congruent vs. incongruent) × 3 (Action Consistency: consistent, inconsistent, control) repeated-measures ANOVA. Condition-level means, standard deviations, and 95% confidence intervals (CIs) are reported in Table 1. The gaze-cueing effect, computed per participant as the reaction time in incongruent minus congruent trials, was 15 ms (*SD* = 28) in the consistent, 5 ms (*SD* = 34) in the inconsistent, and 14 ms (*SD* = 39) in the control condition.
 
-Table 1: Mean RTs, standard deviations (SD) in parentheses, and 95% confidence intervals (CI) per condition, ms.
+Table 1: Mean RTs, standard deviations (SD) in parentheses, and 95% CIs per condition, ms.
 
 | Action Consistency | Gaze Congruency: Congruent | Gaze Congruency: Incongruent |
 |:---|:---:|:---:|
@@ -32,13 +32,13 @@ Table 1: Mean RTs, standard deviations (SD) in parentheses, and 95% confidence i
 | Inconsistent | 512 (89), 484–540 | 517 (80), 491–542 |
 | Control | 522 (99), 490–553 | 536 (89), 508–564 |
 
-*Note.* N = 41. Values are M (SD), 95% CI, in ms, rounded to the nearest millisecond. Asterisks mark significant gaze-cueing effects (congruent vs. incongruent; Bonferroni-corrected for all pairs of the six conditions): \* p < 0.05; \*\* p < 0.01; \*\*\* p < 0.001; exploratory, because the interaction was not significant (see the Supplementary materials).
+*Note.* N = 41. Values are M (SD), 95% CI of the mean, in ms, rounded to the nearest millisecond. Asterisks mark significant gaze-cueing effects (congruent vs. incongruent; exploratory, see the Supplementary materials): \* p < 0.05; \*\* p < 0.01; \*\*\* p < 0.001.
 
 The ANOVA obtained a significant main effect of Gaze Congruency, F(1, 40) = 14.25, p \< 0.001, $\eta_{p}^{2}$ = 0.263, which suggests that target discrimination was faster in congruent (M = 511 ms) than in incongruent trials (M = 523 ms). This replicates the standard gaze-cueing effect and confirms that the procedure worked as intended: participants responded faster to targets appearing on the side the face was looking at. The main effect of Action Consistency was also significant, F(1.45, 58.15) = 5.38, p = 0.014, $\eta_{p}^{2}$ = 0.118. Bonferroni post-hoc comparisons showed that the control condition (M = 529 ms) was 20 ms slower than the consistent condition (M = 508 ms; p = 0.018, Cohen's d = 0.23). The inconsistent condition (M = 514 ms) did not differ significantly from either the control (p = 0.183, d = 0.17) or the consistent condition (p = 0.481, d = 0.07). Responses were thus fastest when the gaze followed the participant's own choice, and slowest when no choice had been made at all. The Gaze Congruency × Action Consistency interaction was not significant, F(1.98, 79.38) = 1.09, p = 0.341, $\eta_{p}^{2}$ = 0.027 (Figure 1), indicating that the gaze-cueing effect did not differ significantly across the Action Consistency conditions. In other words, the direction of the gaze and the participant's own action influenced reaction times independently: whether the gaze followed or contradicted the participant's choice did not change how strongly it oriented attention. Exploratory tests of the gaze-cueing effect within each action condition are reported in the Supplementary materials.
 
 ![](exp1_v1.2_media/media/fig1_rt_gaze_action.png)
 
-Figure 1: Mean reaction times by gaze congruency and action consistency. Vertical bars denote 95% within-subject confidence intervals (Cousineau, 2005; Morey, 2008). Asterisks mark significant gaze-cueing effects (congruent vs. incongruent; Bonferroni-corrected for all pairs of the six conditions): \* p < 0.05; \*\* p < 0.01; \*\*\* p < 0.001; exploratory, because the interaction was not significant.
+Figure 1: Mean reaction times by gaze congruency and action consistency. Vertical bars denote 95% within-subject CIs (Cousineau, 2005; Morey, 2008). Asterisks mark significant gaze-cueing effects (exploratory): \* p < 0.05; \*\* p < 0.01; \*\*\* p < 0.001.
 
 ### Reaction times controlling for initiation time (ANCOVA)
 
@@ -50,13 +50,13 @@ The Action Consistency × initiation time interaction was significant, F(1.55, 6
 
 ![](exp1_v1.2_media/media/fig2_ancova_median_split.png)
 
-Figure 2: Mean reaction time (averaged over gaze congruency) by action consistency for participants with faster and slower initiation times (median split at 423 ms; n = 21 and 20). The split is used for illustration only; the ANCOVA treated initiation time as a continuous covariate. Vertical bars denote 95% within-subject confidence intervals (Cousineau, 2005; Morey, 2008).
+Figure 2: Mean reaction times by action consistency for faster and slower initiators (median split at 423 ms; n = 21 and 20), for illustration only. Vertical bars denote 95% within-subject CIs (Cousineau, 2005; Morey, 2008).
 
 ### Explicit sense of agency
 
-The three questions measuring explicit sense of agency (caused, controlled, predicted) were rated on a 7-point Likert scale (1 = \"I completely disagree\", 7 = \"I completely agree\"). The ratings were analyzed with a 3 (Question: caused, controlled, predicted) × 3 (Action Consistency: consistent, inconsistent, control) repeated-measures ANOVA. Means, standard deviations, and 95% confidence intervals are reported in Table 2 and Figure 3. Shapiro-Wilk tests showed that the ratings deviated from normality in eight of the nine conditions (see also the Q-Q plots in Figure S1 in the Supplementary materials). The analysis was therefore repeated with non-parametric tests (Friedman tests: Action Consistency, χ²(2) = 60.01, p \< 0.001; Question, χ²(2) = 27.55, p \< 0.001; and Bonferroni-corrected Wilcoxon signed-rank tests for all comparisons), which yielded the same pattern of significant and non-significant results, with one exception: in the consistent condition, the caused question was rated significantly higher than the predicted question in the non-parametric test (p = 0.021), but not in the ANOVA post-hoc comparison (p = 0.051). Most participants rated the caused question higher, but a few rated it considerably lower, which increased the variability of the differences; this result is therefore not interpreted further. The parametric results are reported below. The Greenhouse-Geisser correction was applied to all effects.
+The three questions measuring explicit sense of agency (caused, controlled, predicted) were rated on a 7-point Likert scale (1 = \"I completely disagree\", 7 = \"I completely agree\"). The ratings were analyzed with a 3 (Question: caused, controlled, predicted) × 3 (Action Consistency: consistent, inconsistent, control) repeated-measures ANOVA. Means, standard deviations, and 95% CIs are reported in Table 2 and Figure 3. Shapiro-Wilk tests showed that the ratings deviated from normality in eight of the nine conditions (see also the Q-Q plots in Figure S1 in the Supplementary materials). The analysis was therefore repeated with non-parametric tests (Friedman tests: Action Consistency, χ²(2) = 60.01, p \< 0.001; Question, χ²(2) = 27.55, p \< 0.001; and Bonferroni-corrected Wilcoxon signed-rank tests for all comparisons), which yielded the same pattern of significant and non-significant results, with one exception: in the consistent condition, the caused question was rated significantly higher than the predicted question in the non-parametric test (p = 0.021), but not in the ANOVA post-hoc comparison (p = 0.051). Most participants rated the caused question higher, but a few rated it considerably lower, which increased the variability of the differences; this result is therefore not interpreted further. The parametric results are reported below. The Greenhouse-Geisser correction was applied to all effects.
 
-Table 2: Mean ratings, standard deviations (SD) in parentheses, and 95% confidence intervals (CI) for the three sense-of-agency questions by action consistency.
+Table 2: Mean ratings, standard deviations (SD) in parentheses, and 95% CIs for the three sense-of-agency questions by action consistency.
 
 | Question | Consistent | Inconsistent | Control |
 |:---|:---:|:---:|:---:|
@@ -64,11 +64,11 @@ Table 2: Mean ratings, standard deviations (SD) in parentheses, and 95% confiden
 | Controlled | 4.39 (1.76), 3.83–4.95 | 2.40 (1.34), 1.98–2.82 | 1.52 (0.88), 1.24–1.80 |
 | Predicted | 4.84 (1.47), 4.38–5.30 | 2.75 (1.38), 2.31–3.19 | 2.60 (1.29), 2.19–3.01 |
 
-*Note.* N = 41. Values are M (SD), 95% CI. Ratings were made on a 7-point Likert scale (1 = "I completely disagree", 7 = "I completely agree").
+*Note.* N = 41. Values are M (SD), 95% CI of the mean. Ratings were made on a 7-point Likert scale (1 = "I completely disagree", 7 = "I completely agree").
 
 ![](exp1_v1.2_media/media/fig3_soa_ratings.png)
 
-Figure 3: Mean ratings by question and action consistency. Vertical bars denote 95% within-subject confidence intervals (Cousineau, 2005; Morey, 2008).
+Figure 3: Mean ratings of the three questions and their mean (overall, hatched) by action consistency. Vertical bars denote 95% within-subject CIs (Cousineau, 2005; Morey, 2008). Asterisks mark significant differences between the overall ratings (upper brackets) and between the questions within a condition (lower brackets): \* p < 0.05; \*\* p < 0.01; \*\*\* p < 0.001.
 
 The ANOVA revealed a significant main effect of Action Consistency, F(1.84, 73.74) = 82.56, p \< 0.001, $\eta_{p}^{2}$ = 0.674, and a significant main effect of Question, F(1.70, 68.10) = 20.61, p \< 0.001, $\eta_{p}^{2}$ = 0.340. In addition, the Action Consistency × Question interaction was significant, F(2.32, 92.86) = 26.26, p \< 0.001, $\eta_{p}^{2}$ = 0.396.
 
@@ -80,7 +80,7 @@ Bonferroni post-hoc comparisons of the interaction (corrected for all pairs of t
 
 Within each question, the ratings for the caused and controlled questions differed significantly between all three action conditions (all p ≤ 0.006). For the predicted question, the consistent condition differed significantly from both the inconsistent and the control condition (both p \< 0.001), whereas the inconsistent (M = 2.75) and control conditions (M = 2.60) did not differ (p = 1.000, d = 0.10). Thus, when the gaze contradicted their choice, participants felt they had predicted the direction of the gaze movement no more than when they had made no choice at all.
 
-Taken together, all three questions were sensitive to the action-consistency manipulation, which shows that they are effective measures of explicit sense of agency in this task. The caused question changed most across conditions (from 5.70 to 1.74) and the predicted question least (from 4.84 to 2.60). The three questions did not, however, follow the same pattern across conditions, which suggests that, while related, they capture different aspects of explicit sense of agency (see also the correlations between the questions in the Supplementary materials). The controlled question was rated lower than the caused question in all conditions (significantly so in the two action conditions).
+Taken together, all three questions were sensitive to the action-consistency manipulation, which shows that they are effective measures of explicit sense of agency in this task. The caused question changed most across conditions (from 5.70 to 1.74) and the predicted question least (from 4.84 to 2.60); in other words, the action manipulation affected the caused question most strongly. The three questions did not, however, follow the same pattern across conditions, which suggests that, while related, they capture different aspects of explicit sense of agency (see also the correlations between the questions in the Supplementary materials). The controlled question was rated lower than the caused question in all conditions (significantly so in the two action conditions).
 
 
 In summary, Experiment 1 replicated the standard gaze-cueing effect. Both the direction of the gaze and the participant's own action influenced reaction times: responses were faster when the gaze followed the participant's choice than when no choice had been made. However, the two factors did not interact, so action-outcome consistency did not modulate gaze cueing, and this remained true when initiation time was controlled. The explicit sense-of-agency ratings followed the action-consistency manipulation, with the highest agency reported in the consistent and the lowest in the control condition.

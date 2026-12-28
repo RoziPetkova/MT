@@ -127,17 +127,66 @@ fig.savefig(os.path.join(OUT, "fig2_ancova_median_split.png"))
 print("median split at", round(med), [len(g) for _, g in groups])
 print("group means (cons/incons/ctrl):", [m.round(0) for m in g_means])
 
-# ---- Figure 3: SoA ratings by Question x Action Consistency -----------------
+# ---- Ratings figure: bars per action condition (3 questions + overall) ------
+# Overall = mean of the three questions (the Action Consistency main effect).
+# Stars: paired t-tests with Bonferroni, which reproduce the JASP post-hocs exactly:
+#   overall bars between conditions x3 (main-effect table); questions within a condition x36 (all pairs of the 9 cells).
+# * p < .05, ** p < .01, *** p < .001 (as in the pilot). Y axis starts at 1 = lowest scale point.
+import itertools
+GREY = "#8c8c88"
 qs = {"Caused": "caused", "Controlled": "control", "Predicted": "predict"}
 conds = ["consistent", "inconsistent", "control"]
-wide = d[[f"{c}_{q}" for q in qs.values() for c in conds]]
-ci = morey_ci(wide)
-means = [d[[f"{c}_{q}" for c in conds]].mean().to_numpy() for q in qs.values()]
-cis = [ci[i * 3:(i + 1) * 3] for i in range(3)]
-fig, ax = plt.subplots(figsize=(6, 4.2), dpi=300)
-line_plot(ax, means, cis, list(qs), [BLUE, ORANGE, AQUA], ["o", "s", "^"])
-ax.set_ylim(1, 7)
+cell = lambda c, q: d[f"{c}_{q}"]
+overall = pd.DataFrame({c: d[[f"{c}_{q}" for q in qs.values()]].mean(axis=1) for c in conds})
+ci_q = morey_ci(d[[f"{c}_{q}" for c in conds for q in qs.values()]]).reshape(3, 3)   # rows = condition
+ci_o = morey_ci(overall)
+stars = lambda p: "***" if p < .001 else "**" if p < .01 else "*" if p < .05 else ""
+pb = lambda x, y, k: min(stats.ttest_rel(x, y).pvalue * k, 1)
+
+w = 0.19
+offs = (np.arange(4) - 1.5) * (w + 0.015)
+fig, ax = plt.subplots(figsize=(6.4, 5.0), dpi=300)
+cols = [BLUE, ORANGE, AQUA, GREY]
+labels = list(qs) + ["Overall (mean of the three questions)"]
+top = np.zeros((3, 4))
+for i, c in enumerate(conds):
+    vals = [cell(c, q).mean() for q in qs.values()] + [overall[c].mean()]
+    errs = list(ci_q[i]) + [ci_o[i]]
+    for j in range(4):
+        x = i + offs[j]
+        ax.bar(x, vals[j] - 1, w, bottom=1, color=cols[j], edgecolor="white", lw=0.8,
+               hatch="///" if j == 3 else None, label=labels[j] if i == 0 else None, zorder=2)
+        ax.errorbar(x, vals[j], yerr=errs[j], color="#333333", lw=0, elinewidth=1, capsize=2.5, zorder=3)
+        top[i, j] = vals[j] + errs[j]
+
+def bracket(x0, x1, y, txt, h=0.08):
+    ax.plot([x0, x0, x1, x1], [y - h, y, y, y - h], color="black", lw=0.9, zorder=4)
+    ax.text((x0 + x1) / 2, y - 0.02, txt, ha="center", va="bottom", fontsize=11)
+
+# questions within each condition (x36)
+ymax = top.max()
+for i, c in enumerate(conds):
+    y = top[i, :3].max() + 0.2
+    pairs = sorted(itertools.combinations(enumerate(qs.values()), 2), key=lambda t: t[1][0] - t[0][0])
+    for (j1, q1), (j2, q2) in pairs:
+        s_ = stars(pb(cell(c, q1), cell(c, q2), 36))
+        if s_:
+            bracket(i + offs[j1], i + offs[j2], y, s_); ymax = max(ymax, y); y += 0.5
+# overall bars between conditions (x3), stacked above everything
+y = ymax + 0.6
+for (i1, c1), (i2, c2) in sorted(itertools.combinations(enumerate(conds), 2), key=lambda t: t[1][0] - t[0][0]):
+    s_ = stars(pb(overall[c1], overall[c2], 3))
+    if s_:
+        bracket(i1 + offs[3], i2 + offs[3], y, s_); ymax = max(ymax, y); y += 0.5
+ax.set_xticks(range(3), ACTIONS)
+ax.set_xlabel("Action Consistency")
+ax.set_ylim(1, max(7, ymax + 0.4))
+ax.set_yticks(range(1, 8))
+ax.spines["left"].set_bounds(1, 7)   # axis drawn only over the scale (1–7); brackets may sit above it
 style(ax, "Mean rating (1–7)")
+ax.grid(False)
+for t in range(2, 8): ax.axhline(t, color=GRID, lw=0.6, zorder=0)
+ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.17), ncol=2)
 fig.tight_layout()
 fig.savefig(os.path.join(OUT, "fig3_soa_ratings.png"))
 
