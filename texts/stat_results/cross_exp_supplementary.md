@@ -18,6 +18,14 @@ Table S1: Mixed ANOVA on log-transformed reaction times.
 
 *Note.* N = 138. Greenhouse-Geisser-corrected degrees of freedom for effects with more than two levels.
 
+## Length of the random interval in the control condition
+
+In control trials, the gaze shift began after a random interval of 350 to 550 ms. To test whether the length of this interval affected response times, each participant's reaction times in the control condition (correct trials after trimming) were correlated with the length of the interval, and the Fisher-transformed correlations were tested against zero. The interval did not predict reaction times in any experiment (Experiment 1: mean r = −0.02, t(40) = −1.05, p = 0.298; Experiment 2: mean r = 0.01, t(47) = 0.49, p = 0.624; Experiment 3: mean r = 0.01, t(48) = 0.45, p = 0.657; all three experiments: mean r = 0.00, t(137) = −0.05, p = 0.959). Mean reaction times for intervals of 350–400, 401–450, 451–500 and 501–550 ms were 535, 525, 528 and 522 ms in Experiment 1, 529, 533, 525 and 538 ms in Experiment 2, and 525, 528, 532 and 525 ms in Experiment 3.
+
+## Effect of the gaze on its own after an action choice and in the control condition
+
+To compare how strongly the gaze cued attention with and without a preceding action choice, the advantage of gazed-only over uncued targets (INCONS-CONGR vs. CONS-INCONGR; in both cells the target appeared away from the chosen side, so only the gaze differed) was compared with the gaze-cueing effect in the control condition. This analysis was exploratory. The effect of the gaze on its own was numerically smaller after an action choice than in the control condition in Experiment 1 (4 vs. 14 ms; t(40) = 1.23, p = 0.227) and Experiment 3 (9 vs. 19 ms; t(48) = 1.40, p = 0.168), but not in Experiment 2 (13 vs. 13 ms; t(47) = 0.02, p = 0.982). Across the three experiments, the difference was 7 ms (9 vs. 15 ms) and not significant, t(135) = 1.63, p = 0.105, and it did not differ between the experiments, F(2, 135) = 0.66, p = 0.520. Because the two effects come from different trial types and control trials were slower overall, the comparison is approximate.
+
 ## Sense-of-agency ratings: descriptive statistics and full results
 
 Table S2: Mean ratings, standard deviations (SD) in parentheses, and 95% CIs by action consistency, question and experiment.
