@@ -149,6 +149,9 @@ open (marked XXX).
 `texts/stat_results/cross_exp_results_v1.md` (+ supplementary; Section 4.5), checked against JASP/CSV. Exp3 RAW archived; the `_02.4.*_RAW.md`
 cross-experiment drafts are superseded by the new chapter. Status and open items: `texts/0.thesis_knowledge_base.md` §9.
 
+**General Discussion (2026-12-30):** v1 draft `texts/_03.1.general_discussion_v1.md` (+ Conclusion), plan `texts/_03.0.general_discussion_PLAN.md`,
+Word export for review in `texts/word_exports/`. Not yet in the build. Status, structure and open points: `texts/0.thesis_knowledge_base.md` §10.
+
 All four results files (`texts/archive/_02.1.exp1_full_OLD.md`, `texts/archive/_02.2.exp2_full_RAW.md`, `_02.3.exp3_full_RAW.md`,
 `_02.4.q_data_cross_experiment_results_RAW.md`, `_02.4.rt_cross_experiment_results_RAW.md`) have been
 through a full number-by-number audit against their JASP/CSV sources and had every discrepancy found
