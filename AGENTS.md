@@ -147,26 +147,25 @@ open (marked XXX).
 
 **Experiment 3 and cross-experiment (2026-12-28):** `texts/stat_results/exp3_results_v1.md` (+ supplementary; Section 4.4) and
 `texts/stat_results/cross_exp_results_v1.md` (+ supplementary; Section 4.5), checked against JASP/CSV. Exp3 RAW archived; the `_02.4.*_RAW.md`
-cross-experiment drafts are superseded by the new chapter. Status and open items: `texts/0.thesis_knowledge_base.md` §9.
+cross-experiment drafts are superseded by the new chapter and are in `texts/archive/` (since 2027-01-02). Status and open items: `texts/0.thesis_knowledge_base.md` §2 (Current files) and §6 (What is left to do).
 
-**General Discussion (2026-12-30):** v1 draft `texts/_03.1.general_discussion_v1.md` (+ Conclusion), plan `texts/_03.0.general_discussion_PLAN.md`,
-Word export for review in `texts/word_exports/`. Not yet in the build. Status, structure and open points: `texts/0.thesis_knowledge_base.md` §10.
+**General Discussion (2027-01-02):** current draft `texts/_03.1.general_discussion_v2.md` (+ Conclusion) with summary `texts/general_discussion_v2_summary.md`;
+the older v1, the plan and the early RT discussion draft are archived (`texts/archive/_03.1.general_discussion_v1.md`,
+`texts/archive/_03.0.general_discussion_PLAN.md`, `texts/archive/_03.1.general_discussion_RT_RAW.md`). The analysis plan
+`1.analysis_plan.md` is also in `texts/archive/`. Not yet in the build. Status, structure and open points: `texts/0.thesis_knowledge_base.md` §9 (General Discussion v2).
 
-All four results files (`texts/archive/_02.1.exp1_full_OLD.md`, `texts/archive/_02.2.exp2_full_RAW.md`, `_02.3.exp3_full_RAW.md`,
-`_02.4.q_data_cross_experiment_results_RAW.md`, `_02.4.rt_cross_experiment_results_RAW.md`) have been
-through a full number-by-number audit against their JASP/CSV sources and had every discrepancy found
-fixed. Treat them as currently accurate, but **any future edit should still be re-verified against
+The current results chapters (`texts/stat_results/exp1_results_v1.2.md`, `exp2_results_v1.md`, `exp3_results_v1.md`,
+`cross_exp_results_v1.md`) and their supplementaries (`exp1_supplementary.md`, `exp2_supplementary.md`,
+`exp3_supplementary.md`, `cross_exp_supplementary.md`) have been checked number by number against their
+JASP/CSV sources and had every discrepancy found fixed.
+Treat them as currently accurate, but **any future edit should still be re-verified against
 source** rather than assumed correct indefinitely — this is a living document, not a one-time
-guarantee.
+guarantee. Files in `texts/archive` are old. Never take numbers or claims from them.
 
-Exp2's file additionally has an extended theoretical discussion (in the Correlation section and the
-Questionnaire Analyses section) built up through back-and-forth this session, covering: why
-initiation time correlates with RT in Exp2 but not Exp1 (reliability, not variance — Freeman &
-Ambady, 2010; Hedge, Powell, & Sumner, 2018), why control's correlation is a bit stronger than
-active conditions' (effector-switching cost — Philipp & Koch, 2005), and why the questionnaire
-Action-Consistency effect is smaller/less differentiated in Exp2 than Exp1 (cue-integration dilution
-— Synofzik, Vosgerau, & Newen, 2008; Moore & Fletcher, 2012). None of these citations have been
-independently verified against a database — check before treating as final.
+The results chapters report only results, with short plain-language explanations.
+Theoretical interpretation belongs in `texts/_03.1.general_discussion_v2.md`. Ideas that
+are not used there are in `texts/0.thesis_knowledge_base.md`, section 8. Before using one of those ideas, check in
+the corpus that each cited paper says what the idea claims.
 
 `texts/2.structure.md` is the authoritative thesis outline (chapter/section numbering) — read it
 before restructuring any write-up content.
@@ -183,7 +182,7 @@ before restructuring any write-up content.
 - `_corpus/` is git-ignored and regenerated from the local Zotero library (`python literature/build_corpus.py`).
 - The full check procedure (verify citations, scan for other sources, citation plan) is the `lit-check` skill
   in `.claude/skills/lit-check/SKILL.md`. Other agents without skill support should follow that file directly.
-- "Where to use which paper" reminders live in `texts/0.thesis_knowledge_base.md` §5 (the citation plan),
+- "Where to use which paper" reminders live in `texts/0.thesis_knowledge_base.md` §5 (Citation map),
   not in a separate tag file. Zotero `MT_` tags are the user's topic tags; don't duplicate them.
 
 ## JASP file extraction — pitfalls if you script against `.jasp` files directly

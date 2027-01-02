@@ -1,10 +1,18 @@
 # Cross-Experiment Analysis: Supplementary materials
 
+## Power analysis
+
+The post-hoc power analysis reported in the main text was conducted in G\*Power 3.1.9.6 (Faul et al., 2007), using the 'ANOVA: Repeated measures, within-between interaction' procedure with G\*Power's default effect size specification (f = 0.20, $\alpha = 0.05$, $N = 138$, 3 groups, 6 measurements, a correlation of 0.50 among the repeated measures, $\varepsilon = 1$). It yielded a power above 0.99. This analysis treats the six conditions as the levels of one factor, and its f is not on the same scale as the effect sizes below.
+
+In addition, sensitivity analyses were conducted with the same procedure for the three-way interaction in milliseconds and for the Action Consistency × Experiment interaction on Cohen's d ($N = 138$, 3 groups, 3 measurements, $\alpha = 0.05$, power = 0.80). As in the individual experiments, the observed effect sizes were derived from the partial eta-squared values, and the effect size option "as in SPSS" was selected in G\*Power. Because Gaze Congruency has only two levels, the three-way interaction corresponds to the Action Consistency × Experiment interaction on the gaze-cueing effect; it was therefore analyzed with 3 measurements.
+
+For the three-way interaction in milliseconds ($\varepsilon = 0.941$), the smallest detectable effect was $f = 0.22$. The observed effect was slightly smaller ($f = 0.19$, $\eta_{p}^{2} = 0.033$). For the Action Consistency × Experiment interaction on Cohen's d ($\varepsilon = 0.918$), the smallest detectable effect was also $f = 0.22$, and the observed effect was about the same size ($f = 0.22$, $\eta_{p}^{2} = 0.046$).
+
 ## Mixed ANOVA on log-transformed reaction times
 
-The 2 (Gaze Congruency) × 3 (Action Consistency) × 3 (Experiment) mixed ANOVA was repeated on log-transformed reaction times. The results matched the analysis in milliseconds, except that the three-way interaction was significant.
+The 2 (Gaze Congruency) × 3 (Action Consistency) × 3 (Experiment) mixed ANOVA was repeated on log-transformed reaction times (Table S7). The results matched the analysis in milliseconds, except that the three-way interaction was significant.
 
-Table S1: Mixed ANOVA on log-transformed reaction times.
+Table S7: Mixed ANOVA on log-transformed reaction times.
 
 | Effect | F | p | $\eta_{p}^{2}$ |
 |:---|:---:|:---:|:---:|
@@ -28,7 +36,7 @@ To compare how strongly the gaze cued attention with and without a preceding act
 
 ## Sense-of-agency ratings: descriptive statistics and full results
 
-Table S2: Mean ratings, standard deviations (SD) in parentheses, and 95% CIs by action consistency, question and experiment.
+Table S8: Mean ratings, standard deviations (SD) in parentheses, and 95% CIs by action consistency, question and experiment.
 
 | Action Consistency | Question | Experiment 1 (keypress) | Experiment 2 (mouse click) | Experiment 3 (touchscreen tap) |
 |:---|:---|:---:|:---:|:---:|
@@ -47,7 +55,7 @@ Table S2: Mean ratings, standard deviations (SD) in parentheses, and 95% CIs by 
 
 *Note.* N = 41, 48 and 49. Values are M (SD), 95% CI of the mean. Ratings were made on a 7-point Likert scale (1 = "I completely disagree", 7 = "I completely agree").
 
-Table S3: Mixed ANOVA on the sense-of-agency ratings.
+Table S9: Mixed ANOVA on the sense-of-agency ratings.
 
 | Effect | F | p | $\eta_{p}^{2}$ |
 |:---|:---:|:---:|:---:|
@@ -65,4 +73,4 @@ Levene's tests showed unequal variances between the experiments in two of the ni
 
 For the Question × Experiment interaction, the experiments were compared within each question (ratings averaged over the three action conditions; Bonferroni correction for nine comparisons). The caused question was rated 0.69 points higher in Experiment 1 (M = 3.96) than in Experiment 2 (M = 3.27; p = 0.019, d = 0.67) and 1.06 points higher than in Experiment 3 (M = 2.90; p \< 0.001, d = 1.02); Experiments 2 and 3 did not differ (p = 0.775, d = 0.35). The controlled and predicted questions did not differ between the experiments (all p = 1.000).
 
-For the three-way interaction, the experiments were compared for each question within each action condition (Bonferroni correction for 27 comparisons; Figure 2 in the main text). In the consistent condition, Experiment 1 was rated higher than both Experiment 2 and Experiment 3 on the caused question (5.70 vs. 3.88 and 3.56; both p \< 0.001, d = 1.22 and 1.43) and on the predicted question (4.84 vs. 3.69 and 3.67; p = 0.003 and p = 0.002, d = 0.84 and 0.86). In the inconsistent condition, Experiment 1 was rated higher than Experiment 3 on the caused question (4.45 vs. 3.08; p = 0.003, d = 0.85). No other comparison was significant, apart from the controlled question discussed above, and Experiments 2 and 3 did not differ in any condition or question (all p = 1.000).
+For the three-way interaction, the experiments were compared for each question within each action condition (Bonferroni correction for 27 comparisons; Figure 11 in the main text). In the consistent condition, Experiment 1 was rated higher than both Experiment 2 and Experiment 3 on the caused question (5.70 vs. 3.88 and 3.56; both p \< 0.001, d = 1.22 and 1.43) and on the predicted question (4.84 vs. 3.69 and 3.67; p = 0.003 and p = 0.002, d = 0.84 and 0.86). In the inconsistent condition, Experiment 1 was rated higher than Experiment 3 on the caused question (4.45 vs. 3.08; p = 0.003, d = 0.85). No other comparison was significant, apart from the controlled question discussed above, and Experiments 2 and 3 did not differ in any condition or question (all p = 1.000).

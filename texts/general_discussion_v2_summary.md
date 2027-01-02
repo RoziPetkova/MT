@@ -47,4 +47,4 @@ Summary of `_03.1.general_discussion_v2.md`, 2026-12-31.
 
 - Make the GitHub repo private before pushing (participant names in `SS_list.xlsx`, also in the history).
 - Push: discussion v1 and v2, `cross_exp_results_v1.md`, `_01.1.gaze_cueing.md`, `mixed_anova_all_experiments.jasp`.
-- Add to Zotero and read in full before citing: Hayward & Ristic 2013; Slessor et al. 2019; Gao & Theeuwes 2020; Murty et al. 2015; Rolfs et al. 2013; Kirsch et al. 2021; Park et al. 2021.
+- Read in full (in Zotero and the corpus since 2027-01-02), then check the sentences that cite them: Hayward & Ristic 2013; Slessor et al. 2019; Gao & Theeuwes 2020; Murty et al. 2015; Rolfs et al. 2013; Kirsch et al. 2021; Park et al. 2021.

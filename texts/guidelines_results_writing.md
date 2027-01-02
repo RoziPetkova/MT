@@ -25,7 +25,7 @@ When in doubt, follow the model paper, **Petkova & Janyan (2026)**. Armina repea
 
 - **Keep the section structure clean and consistent.** All headings at the same level should have the same format; use Word heading styles, not bold text or plain paragraphs.
 - **Order:** the power analysis goes at the beginning, before the main analyses.
-- **Power analysis, pilot style:** two or three sentences in the main text: the software, N, α, power, the smallest detectable f for each effect, and the observed f values. The detailed parameters (ρ, ε, formula, retrospective power) go in the supplementary materials.
+- **Power analysis, pilot style (changed 2027-01-02):** two sentences in the main text: a post-hoc power analysis, with the software, N, the effect size f = 0.20 and the power. Details and the sensitivity analysis (smallest detectable f, observed f, ε; G\*Power option "as in SPSS") go in the supplementary materials. Don't report retrospective power for the observed effects. The combined analysis follows the same style. Settings: `stat_results/gpower_settings_and_results.md`.
 - **Never discuss descriptive statistics.** Report them (table), but don't describe them in a separate "Descriptives" part ("the fastest responses were…"). The descriptive table belongs in the ANOVA section, as in the pilot paper.
 - **Don't create a subsection for every step.** Armina rejected separate subsections for "Post-hoc comparisons" and "Simple main effects". Post-hoc results go in the same paragraph as the effect they explain.
 - **Say each result once.** Don't report the same post-hoc comparisons both in the main paragraph and again in a later subsection.
@@ -44,6 +44,7 @@ When in doubt, follow the model paper, **Petkova & Janyan (2026)**. Armina repea
 - **If a table is shown, don't repeat all of it in the text.** Summarise the most important results.
 - **Figures are made in Python, not exported from JASP**, so they all look the same. The script for Experiment 1 is `analysis_outputs/plots/make_exp1_figures.py`; copy it for Experiments 2 and 3. Error bars for repeated-measures means are 95% within-subject CIs, and the caption says so: "Vertical bars denote 95% within-subject confidence intervals (Cousineau, 2005; Morey, 2008)."
 - **Add figures where they help.** Armina asked for a figure of the questionnaire ratings by condition, and one showing how the covariate relates to RT in the ANCOVA. Figure captions follow the model paper: "Figure 1: … Vertical bars denote 95 % CI."
+- **Numbering runs through the whole thesis (2027-01-02):** Figure 1 is the trial timeline (`_01.5`); Experiment 1: Figures 2–4, Tables 1–2; Experiment 2: Figures 5–7, Tables 3–4; Experiment 3: Figures 8–9, Tables 5–6; combined analysis: Figures 10–11, Table 7. Supplementary materials: Figures S1–S3; Tables S1–S2, S3–S4, S5–S6, S7–S9. When a table or figure is added or removed, renumber everything after it, including the mentions in the text.
 
 ## 4. Reporting statistics
 

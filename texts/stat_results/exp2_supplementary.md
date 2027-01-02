@@ -2,25 +2,23 @@
 
 ## Power analysis
 
-<!-- TO RUN IN G*POWER: everything marked XXX. Same procedure as Exp1 (ANOVA: Repeated measures, within factors; the interaction with 3 measurements as a proxy for its 2 df). Inputs from analysis_exp2.jasp: N = 48, alpha = 0.05, power = 0.80, epsilon = 0.644 (Action Consistency) and 0.951 (interaction). rho: estimate it the same way as Horea did for Exp1 (I could not reproduce Horea's rho values for the main effects from the Exp1 data). The observed f and partial eta-squared values are from the JASP file and are final. -->
+The post-hoc power analysis reported in the main text was conducted in G\*Power 3.1.9.6 (Faul et al., 2007), using the 'ANOVA: Repeated measures, within factors' procedure with G\*Power's default effect size specification (f = 0.20, $\alpha = 0.05$, $N = 48$, 6 measurements, a correlation of 0.50 among the repeated measures, $\varepsilon = 1$). It yielded a power of 0.97. This analysis treats the six conditions as the levels of one factor, and its f is not on the same scale as the effect sizes below.
 
-Retrospective power and sensitivity analyses were conducted in G\*Power 3.1.9.6 (Faul et al., 2007) for the main effects and the interaction of the 2 × 3 repeated-measures design, as in Experiment 1. Effect sizes for retrospective power (Cohen's f) were derived from the observed partial eta-squared values using $f = \sqrt{\eta_{p}^{2}/\left( 1 - \eta_{p}^{2} \right)}$. The following parameters were used: $N = 48$, $\alpha = 0.05$, and the correlation between a participant's reaction times in the different conditions (ρ), estimated from the data ($\rho$ = XXX for Gaze Congruency, XXX for Action Consistency and XXX for the interaction). The Greenhouse-Geisser epsilon (ε), also estimated from the data, was entered as the nonsphericity correction ($\varepsilon = 0.644$ for Action Consistency and $\varepsilon = 0.951$ for the interaction).
+In addition, sensitivity analyses were conducted for the main effects and the interaction of the 2 × 3 repeated-measures design, as in Experiment 1, using the 'ANOVA: Repeated measures, within factors' procedure ($N = 48$, $\alpha = 0.05$). The observed effect sizes (Cohen's f) were derived from the partial eta-squared values using $f = \sqrt{\eta_{p}^{2}/\left( 1 - \eta_{p}^{2} \right)}$. The effect size option "as in SPSS" was therefore selected in G\*Power, so that the smallest detectable and the observed effects are expressed on the same scale. The Greenhouse-Geisser epsilon (ε), estimated from the data, was entered as the nonsphericity correction ($\varepsilon = 0.644$ for Action Consistency and $\varepsilon = 0.951$ for the interaction).
 
-The sensitivity analysis for the Gaze Congruency main effect (2 measurements, $N = 48$, $\alpha = 0.05$, power = 0.80, $\rho$ = XXX, $\varepsilon = 1$) showed that the smallest detectable effect was $f$ = XXX. The observed effect was considerably larger ($f = 0.608$, $\eta_{p}^{2} = 0.270$), for which retrospective power was XXX.
+For Gaze Congruency (2 measurements, power = 0.80, $\varepsilon = 1$), the smallest detectable effect was $f = 0.42$. The observed effect was larger ($f = 0.608$, $\eta_{p}^{2} = 0.270$).
 
-For Action Consistency (3 measurements, $N = 48$, $\alpha = 0.05$, power = 0.80, $\rho$ = XXX, $\varepsilon = 0.644$), the smallest detectable effect was $f$ = XXX. The observed effect was considerably larger ($f = 0.532$, $\eta_{p}^{2} = 0.220$), for which retrospective power was XXX.
+For Action Consistency (3 measurements, power = 0.80, $\varepsilon = 0.644$), the smallest detectable effect was $f = 0.38$. The observed effect was larger ($f = 0.532$, $\eta_{p}^{2} = 0.220$).
 
-For the Gaze Congruency × Action Consistency interaction (3 measurements as a proxy for the 2-df interaction, $N = 48$, $\alpha = 0.05$, power = 0.80, $\rho$ = XXX, $\varepsilon = 0.951$), the smallest detectable effect was $f$ = XXX. The observed interaction effect was $f = 0.509$ ($\eta_{p}^{2} = 0.206$), for which retrospective power was XXX.
-
-Retrospective power values are reported as supplementary information only. The primary basis for interpretation remains the effect sizes reported in the main text.
+Because Gaze Congruency has only two levels, the Gaze Congruency × Action Consistency interaction corresponds to the effect of Action Consistency on the gaze-cueing effect; it was therefore analyzed with 3 measurements (power = 0.80, $\varepsilon = 0.951$). The smallest detectable effect was $f = 0.33$. The observed effect was larger ($f = 0.509$, $\eta_{p}^{2} = 0.206$).
 
 ## Normality of reaction times and ratings
 
-Figure S1 shows normal Q-Q plots for the mean reaction times in the six conditions and for the ratings of the three sense-of-agency questions in the three action conditions. Points that lie close to the line indicate a normal distribution. The reaction times followed the line closely in most conditions; where they deviated (CONS-CONGR, INCONS-INCONGR and CTRL-INCONGR), the deviation was mainly in the lower tail, where the fastest participants' mean RTs lay above the line. A repeated-measures ANOVA on log-transformed reaction times gave the same pattern of results as the untransformed ANOVA: Gaze Congruency, F(1, 47) = 15.38, p \< 0.001; Action Consistency, F(1.38, 64.71) = 13.23, p \< 0.001; interaction, F(1.92, 90.10) = 14.13, p \< 0.001. The ratings deviated from the line only in the control condition, mainly because many participants used the lowest point of the scale there.
+Figure S2 shows normal Q-Q plots for the mean reaction times in the six conditions and for the ratings of the three sense-of-agency questions in the three action conditions. Points that lie close to the line indicate a normal distribution. The reaction times followed the line closely in most conditions; where they deviated (CONS-CONGR, INCONS-INCONGR and CTRL-INCONGR), the deviation was mainly in the lower tail, where the fastest participants' mean RTs lay above the line. A repeated-measures ANOVA on log-transformed reaction times gave the same pattern of results as the untransformed ANOVA: Gaze Congruency, F(1, 47) = 15.38, p \< 0.001; Action Consistency, F(1.38, 64.71) = 13.23, p \< 0.001; interaction, F(1.92, 90.10) = 14.13, p \< 0.001. The ratings deviated from the line only in the control condition, mainly because many participants used the lowest point of the scale there.
 
 ![](exp2_v1_media/media/fig_s1_qq_plots.png)
 
-Figure S1: Normal Q-Q plots of the mean reaction times (top two rows) and the sense-of-agency ratings (bottom three rows) in each action condition, with the Shapiro-Wilk test for each distribution.
+Figure S2: Normal Q-Q plots of the mean reaction times (top two rows) and the sense-of-agency ratings (bottom three rows) in each action condition, with the Shapiro-Wilk test for each distribution.
 
 ## Gaze-cueing effect as Cohen's d
 
@@ -28,9 +26,9 @@ The gaze-cueing effect was also computed for each participant and action conditi
 
 ## Correlations between reaction times and initiation time
 
-Pearson correlations were computed between the six condition-level reaction times and the mean action initiation time (Table S1). The reaction times were strongly correlated across all conditions, reflecting stable individual differences in response speed. Unlike in Experiment 1, initiation time correlated significantly with the reaction times in all six conditions: participants who took longer to click also responded more slowly to the target.
+Pearson correlations were computed between the six condition-level reaction times and the mean action initiation time (Table S3). The reaction times were strongly correlated across all conditions, reflecting stable individual differences in response speed. Unlike in Experiment 1, initiation time correlated significantly with the reaction times in all six conditions: participants who took longer to click also responded more slowly to the target.
 
-Table S1: Pearson correlations between condition-level reaction times and mean action initiation time.
+Table S3: Pearson correlations between condition-level reaction times and mean action initiation time.
 
 | Variable | 1 | 2 | 3 | 4 | 5 | 6 |
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -46,11 +44,11 @@ Table S1: Pearson correlations between condition-level reaction times and mean a
 
 ## Correlations between the sense-of-agency questions
 
-As in Experiment 1, the ratings of the three questions were correlated within each action condition (Table S2), after each participant's rating on a question was expressed relative to their own average rating on that question across the three conditions. The correlations therefore show whether participants who rated a condition above their own average on one question also did so on the others.
+As in Experiment 1, the ratings of the three questions were correlated within each action condition (Table S4), after each participant's rating on a question was expressed relative to their own average rating on that question across the three conditions. The correlations therefore show whether participants who rated a condition above their own average on one question also did so on the others.
 
 Unlike in Experiment 1, all three questions were significantly correlated in all three conditions, including the control condition. The controlled and predicted questions were the most strongly correlated in every condition, and the caused and predicted questions the least.
 
-Table S2: Pearson correlations between the three sense-of-agency questions within each action condition.
+Table S4: Pearson correlations between the three sense-of-agency questions within each action condition.
 
 | Questions | Consistent | Inconsistent | Control |
 |:---|:---:|:---:|:---:|
@@ -62,4 +60,4 @@ Table S2: Pearson correlations between the three sense-of-agency questions withi
 
 ## Relationship between the sense-of-agency ratings and the gaze-cueing effect
 
-As in Experiment 1, it was examined whether participants who reported a stronger sense of agency in a condition also showed a larger gaze-cueing effect in that condition. For each participant and condition, the three ratings were averaged (after the same correction for individual scale use as above), and the gaze-cueing effect was standardized as Cohen's d. The two measures were not related in any condition: consistent, r = 0.16, p = 0.288; inconsistent, r = −0.18, p = 0.219; control, r = 0.12, p = 0.430.
+As in Experiment 1, it was examined whether participants who reported a stronger sense of agency in a condition also showed a larger gaze-cueing effect in that condition. For each participant and condition, the three ratings were averaged (after the same correction for individual scale use as above), and the gaze-cueing effect was standardized as Cohen's d. The two measures were not related in any condition: consistent, r = 0.16, p = 0.288; inconsistent, r = −0.18, p = 0.219; control, r = 0.12, p = 0.430. The single questions were not related to the gaze-cueing effect in any condition either (all |r| ≤ 0.23, all p ≥ 0.119); for the controlled question in the inconsistent condition, r = −0.06, p = 0.663.
